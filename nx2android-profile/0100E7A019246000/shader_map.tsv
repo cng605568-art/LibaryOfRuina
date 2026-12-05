@@ -1,5 +1,5 @@
-# kind: evidence  Library Of Ruina shaders (provisional profile) (Unity Shader / GLSLC in RomFS + main) → control section + code area keys (dm/gfx/tools/shader_split.py)
-# column 5 records where each key first appears; no PC shader pairing supplied
+# kind: evidence  Library of Ruina shaders (Unity Shader / GLSLC in RomFS + main) → control section + code area keys (dm/gfx/tools/shader_split.py)
+# column 5 records where each key first appears; this game has no PC version to pair with
 package	index	stage	dm_ctl_sha16	source
 vs_data.bin	0	vertex	3ea6f962e0a3d9e4	/Data/Resources/unity default resources#GUI/Text Shader#var19.3
 ps_data.bin	0	pixel	5405484cb9dbb659	/Data/Resources/unity default resources#GUI/Text Shader#var19.3
@@ -103,61 +103,6 @@ ps_data.bin	49	pixel	a6dba14352363908	/Data/Resources/unity default resources#Hi
 vs_data.bin	49	vertex	c69a4bcc2291dd56	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.5
 vs_data.bin	50	vertex	3c5f891dd72a833a	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.6
 ps_data.bin	50	pixel	75ea27ca9132e21f	/Data/Resources/unity default resources#Hidden/InternalErrorShader#var19.6
-cs_data.bin	0	compute	1ff47a1be8517c40	/Data/Resources/unity default resources#Internal-BlendShape#main.0
-cs_data.bin	1	compute	4834bbf5b1f1a4f5	/Data/Resources/unity default resources#Internal-BlendShape#main.0
-cs_data.bin	2	compute	4ee3369f5ffb02f0	/Data/Resources/unity default resources#Internal-BlendShape#main.0
-cs_data.bin	3	compute	561a9025971ce518	/Data/Resources/unity default resources#Internal-BlendShape#main.0
-cs_data.bin	4	compute	93cba607fc3a5495	/Data/Resources/unity default resources#Internal-BlendShape#main.0
-cs_data.bin	5	compute	d50be1885dd1635e	/Data/Resources/unity default resources#Internal-BlendShape#main.0
-cs_data.bin	6	compute	0682782f64ba10b7	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	7	compute	0c484845783e9592	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	8	compute	186ac5594ee12549	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	9	compute	1ad37e4e031668a6	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	10	compute	1f1fc2dec063ae67	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	11	compute	27facbaacd47d58d	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	12	compute	32fdfcb71e663ebf	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	13	compute	3bc3079300a73ac2	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	14	compute	3c0c16d5efe74538	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	15	compute	4237dede4278927f	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	16	compute	4317537b74888ded	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	17	compute	4db16d2739973836	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	18	compute	512a31c3f4687a40	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	19	compute	5f130d5c373d11ab	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	20	compute	6083d70ecf7a269b	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	21	compute	67301fa4e81a7913	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	22	compute	6dcf33ad07108c06	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	23	compute	75fc2acc91414349	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	24	compute	7b0147f3cd3cfb18	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	25	compute	86c0f0251798138f	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	26	compute	896b9ba7367b8f08	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	27	compute	8d0d7a65098c851b	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	28	compute	b2314b69b48522d4	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	29	compute	bad6621f9045da81	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	30	compute	cb2b5c5341fc0161	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	31	compute	d48fd811c52959c3	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	32	compute	d8c6cc3a735f47eb	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	33	compute	db84b792218d0450	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	34	compute	e38f41b5e3cecbd2	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	35	compute	eaf618467603f288	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	36	compute	fd62890863e2c251	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	37	compute	fde0f6bba46755df	/Data/Resources/unity default resources#Internal-Skinning#main.0
-cs_data.bin	38	compute	814fd9314a1fb010	/Data/Resources/unity default resources#Internal-VT-TranslationTableReplace#ReplaceTranslationTable.0
-cs_data.bin	39	compute	0aa49e37e3542cb6	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	40	compute	0b0f5f717727c7d3	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	41	compute	16fe98afe7b6bbd1	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	42	compute	1bc63d86290c21aa	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	43	compute	25e7cf40ef56229c	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	44	compute	2691fee937a7a591	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	45	compute	26d2b6d460df2cf9	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	46	compute	39774ebc06a50b9b	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	47	compute	4971dc491a14a589	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	48	compute	4e6152f99f756c57	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	49	compute	7f772fed275d9c31	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	50	compute	7fca6c3e55d82372	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	51	compute	a79fe6d8542e7277	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	52	compute	b3e69a14f374209c	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	53	compute	b76dea19a82ee4ab	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
-cs_data.bin	54	compute	ee3d650fb0e6b7b0	/Data/Resources/unity default resources#Internal-VT-TranslationTableUpsample#Main.0
 vs_data.bin	51	vertex	8387b33e2d9d15cd	/Data/Resources/unity_builtin_extra#Hidden/BlitCopy#var19.1
 ps_data.bin	51	pixel	f6ee9318f6b303fb	/Data/Resources/unity_builtin_extra#Hidden/BlitCopy#var19.1
 ps_data.bin	52	pixel	7654f06c06af271d	/Data/Resources/unity_builtin_extra#Hidden/BlitCopyDepth#var19.1
@@ -7001,7 +6946,6 @@ ps_data.bin	3470	pixel	639fa80881c80821	/Data/resources.assets#Custom/UIDefaultT
 vs_data.bin	3470	vertex	f49ea7ceeeda1ada	/Data/resources.assets#Custom/UIDefaultThreshhold#var19.4
 ps_data.bin	3471	pixel	bf9558d36b2e5fff	/Data/resources.assets#Custom/UIDefaultThreshhold#var19.5
 vs_data.bin	3471	vertex	d5552b45a54a86f1	/Data/resources.assets#Custom/UIDefaultThreshhold#var19.5
-cs_data.bin	55	compute	66c1595988703b41	/Data/resources.assets#EyeHistogram#KEyeHistogram.0
 vs_data.bin	3472	vertex	94ca70c5a8de9372	/Data/resources.assets#FX/Flare#var19.1
 ps_data.bin	3472	pixel	caf90142daa6373c	/Data/resources.assets#FX/Flare#var19.1
 ps_data.bin	3473	pixel	5ea7c20b6db781e9	/Data/resources.assets#FX_APF_Argalia2_Background1#var19.1
@@ -14256,13 +14200,8 @@ vs_data.bin	7097	vertex	93224b794d471572	/Data/sharedassets1.assets#Skybox/Cubem
 ps_data.bin	7097	pixel	990b9f8b39f34902	/Data/sharedassets1.assets#Skybox/Cubemap#var19.1
 vs_data.bin	7098	vertex	d823abc1a731171a	/Data/sharedassets2.assets#2DxFX_Extra_Shaders/InnerGlow#var19.1
 ps_data.bin	7098	pixel	e3f9fd9cdbafd23f	/Data/sharedassets2.assets#2DxFX_Extra_Shaders/InnerGlow#var19.1
-cs_data.bin	56	compute	b107599a30276368	/Data/sharedassets2.assets#AutoExposure#KAutoExposureAvgLuminance_fixed.0
-cs_data.bin	57	compute	169dceaf59d13a9b	/Data/sharedassets2.assets#AutoExposure#KAutoExposureAvgLuminance_progressive.0
 ps_data.bin	7099	pixel	1a540559ecd79517	/Data/sharedassets2.assets#Custom/2DxFX/Standard/Threshold#var19.1
 vs_data.bin	7099	vertex	d7acda53730a28f1	/Data/sharedassets2.assets#Custom/2DxFX/Standard/Threshold#var19.1
-cs_data.bin	58	compute	2543e4261208f6fe	/Data/sharedassets2.assets#ExposureHistogram#KEyeHistogram.0
-cs_data.bin	59	compute	30d2f625b5b88e06	/Data/sharedassets2.assets#ExposureHistogram#KEyeHistogramClear.0
-cs_data.bin	60	compute	9666c4643f9559b6	/Data/sharedassets2.assets#GaussianDownsample#KMain.0
 ps_data.bin	7100	pixel	dc64990a2515f8f2	/Data/sharedassets2.assets#Hidden/PostProcessing/Bloom#var19.1
 vs_data.bin	7100	vertex	e16f7b63946b37e4	/Data/sharedassets2.assets#Hidden/PostProcessing/Bloom#var19.1
 vs_data.bin	7101	vertex	06bc250a065689c2	/Data/sharedassets2.assets#Hidden/PostProcessing/Bloom#var19.10
@@ -16801,36 +16740,6 @@ ps_data.bin	8367	pixel	446f8becd7babfcd	/Data/sharedassets2.assets#Hidden/PostPr
 vs_data.bin	8367	vertex	ecf98320801240df	/Data/sharedassets2.assets#Hidden/PostProcessing/Uber#var19.998
 vs_data.bin	8368	vertex	9dbf5684145bf2cd	/Data/sharedassets2.assets#Hidden/PostProcessing/Uber#var19.999
 ps_data.bin	8368	pixel	b515a53b1502b97a	/Data/sharedassets2.assets#Hidden/PostProcessing/Uber#var19.999
-cs_data.bin	61	compute	e458c3682d992d5b	/Data/sharedassets2.assets#Histogram#KHistogramClear.0
-cs_data.bin	62	compute	56925050189d5040	/Data/sharedassets2.assets#Histogram#KHistogramGather.0
-cs_data.bin	63	compute	674dcfec3e28ddc7	/Data/sharedassets2.assets#Lut3DBaker#KGenLut3D_AcesTonemap.0
-cs_data.bin	64	compute	de44447c2e9053b0	/Data/sharedassets2.assets#Lut3DBaker#KGenLut3D_CustomTonemap.0
-cs_data.bin	65	compute	2d6762ebdfde401d	/Data/sharedassets2.assets#Lut3DBaker#KGenLut3D_NeutralTonemap.0
-cs_data.bin	66	compute	bb94c5a9e67b4163	/Data/sharedassets2.assets#Lut3DBaker#KGenLut3D_NoTonemap.0
-cs_data.bin	67	compute	408d6961bd979916	/Data/sharedassets2.assets#MultiScaleVODownsample1#MultiScaleVODownsample1.0
-cs_data.bin	68	compute	a4af51077e302a7f	/Data/sharedassets2.assets#MultiScaleVODownsample1#MultiScaleVODownsample1_MSAA.0
-cs_data.bin	69	compute	7f151cd42efc0ebc	/Data/sharedassets2.assets#MultiScaleVODownsample2#MultiScaleVODownsample2.0
-cs_data.bin	70	compute	35c0a1933b2ab9bb	/Data/sharedassets2.assets#MultiScaleVODownsample2#MultiScaleVODownsample2_MSAA.0
-cs_data.bin	71	compute	5167bae02da0c2c3	/Data/sharedassets2.assets#MultiScaleVORender#MultiScaleVORender.0
-cs_data.bin	72	compute	31860895accd6ebb	/Data/sharedassets2.assets#MultiScaleVORender#MultiScaleVORender_MSAA.0
-cs_data.bin	73	compute	532263e88b6bf5c9	/Data/sharedassets2.assets#MultiScaleVORender#MultiScaleVORender_MSAA_interleaved.0
-cs_data.bin	74	compute	0726f2bb2ec9bd57	/Data/sharedassets2.assets#MultiScaleVORender#MultiScaleVORender_interleaved.0
-cs_data.bin	75	compute	935a01ce0d358639	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample.0
-cs_data.bin	76	compute	3ad3eb6eb2636015	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_MSAA.0
-cs_data.bin	77	compute	40555505d8cedda6	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_MSAA_blendout.0
-cs_data.bin	78	compute	f666110e36e74b58	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_MSAA_invert.0
-cs_data.bin	79	compute	2ae00dd3d7172102	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_MSAA_premin.0
-cs_data.bin	80	compute	5ed75c44bd374467	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_MSAA_premin_blendout.0
-cs_data.bin	81	compute	362246db9ebcdfb7	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_blendout.0
-cs_data.bin	82	compute	cc83f97a42cfc79d	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_invert.0
-cs_data.bin	83	compute	7c60b87932842d0e	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_premin.0
-cs_data.bin	84	compute	ac4efcf92781d5c3	/Data/sharedassets2.assets#MultiScaleVOUpsample#MultiScaleVOUpSample_premin_blendout.0
-cs_data.bin	85	compute	f46882e140490113	/Data/sharedassets2.assets#Texture3DLerp#KTexture3DLerp.0
-cs_data.bin	86	compute	a4aa448cd43aaac3	/Data/sharedassets2.assets#Texture3DLerp#KTexture3DLerpToColor.0
-cs_data.bin	87	compute	de1c716eb82fed4a	/Data/sharedassets2.assets#Vectorscope#KVectorscopeClear.0
-cs_data.bin	88	compute	66908af126be6902	/Data/sharedassets2.assets#Vectorscope#KVectorscopeGather.0
-cs_data.bin	89	compute	1e457ed3f0d5286a	/Data/sharedassets2.assets#Waveform#KWaveformClear.0
-cs_data.bin	90	compute	7676fb95d663fb25	/Data/sharedassets2.assets#Waveform#KWaveformGather.0
 vs_main.bin	0	vertex	24e4cd391d993137	main#GLSLC@0x42e3d18
 vs_main.bin	1	vertex	d19b47f9ea5c3cfe	main#GLSLC@0x42e48d8
 ps_main.bin	0	pixel	17b082dfef30eba9	main#GLSLC@0x42e5598
