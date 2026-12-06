@@ -1,0 +1,1408 @@
+[dm] NX2A host on Android: files /storage/emulated/0/Android/data/org.nx2a.libraryofruina/files, RomFS /storage/emulated/0/Android/data/org.nx2a.libraryofruina/files/RomFS, saves /data/user/0/org.nx2a.libraryofruina/files
+[dm] guest thread slots in TLS_SLOT_APP blocks: K18=1 KTLS=2 KTLR=3 KGATE=4
+[dm] [perf] temperatures for the counter: 0 chip zones readable, battery from the battery intent
+[dm] [haptics] device vibrator: yes, on/off only
+[dm] front end: the device's gyroscope (pseudo-gyro) moves the controller's six-axis sensor
+[dm] front end: shaking the device shakes the controller (threshold 1.50 G)
+[dm] front end: display rotation 90 degrees: motion axes follow it
+[dm] hid: the device's motion moves player 1's six-axis sensor (gyroscope + accelerometer)
+[dm] main: gates 31 patch_off 0x55b0000 keys 1/2/3/4
+[dm] main: base 0x715a5e0000 size 0x56c0000
+[dm] subsdk0: gates 8 patch_off 0x6b0000 keys 1/2/3/4
+[dm] subsdk0: base 0x71678a9000 size 0x720000
+[dm] sdk: gates 105 patch_off 0xde0000 keys 1/2/3/4
+[dm] sdk: base 0x7164ab0000 size 0xe74000
+[dm] main: undefined weak __rel_plt_end bound to 0
+[dm] main: undefined weak __rel_plt_start bound to 0
+[dm] main: undefined weak __rel_dyn_end bound to 0
+[dm] main: undefined weak __rel_dyn_start bound to 0
+[dm] main: undefined weak nnProfilerInitialize bound to 0
+[dm] main: undefined weak nnProfilerRecordHeartbeat bound to 0
+[dm] main: undefined weak nnProfilerInitialize bound to 0
+[dm] main: undefined weak nnProfilerRecordHeartbeat bound to 0
+[dm] main: reloc relative=405659 relr=0 abs/glob=1294 jump=926
+[dm] subsdk0: undefined weak __rel_plt_end bound to 0
+[dm] subsdk0: undefined weak __rel_plt_start bound to 0
+[dm] subsdk0: undefined weak __rel_dyn_end bound to 0
+[dm] subsdk0: undefined weak __rel_dyn_start bound to 0
+[dm] subsdk0: _ZThn16_NSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEED1Ev bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE9underflowEv bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__115basic_stringbufIcNS_11char_traitsIcEENS_9allocatorIcEEE7seekoffExNS_8ios_base7seekdirEj bound to an earlier module's definition (main)
+[dm] subsdk0: _ZTCNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE16_NS_13basic_ostreamIcS2_EE bound to an earlier module's definition (main)
+[dm] subsdk0: _ZTCNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE16_NS_13basic_ostreamIcS2_EE bound to an earlier module's definition (main)
+[dm] subsdk0: _ZNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEED0Ev bound to an earlier module's definition (main)
+[dm] subsdk0: _ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE bound to an earlier module's definition (main)
+[dm] subsdk0: _ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE bound to an earlier module's definition (main)
+[dm] subsdk0: reloc relative=1623 relr=0 abs/glob=13850 jump=3924 (some bound to an earlier module's definition)
+[dm] subsdk0: 28 bound to an earlier module's definition in all
+[dm] sdk: undefined weak __rel_plt_end bound to 0
+[dm] sdk: undefined weak __rel_plt_start bound to 0
+[dm] sdk: undefined weak __rel_dyn_end bound to 0
+[dm] sdk: undefined weak __rel_dyn_start bound to 0
+[dm] sdk: undefined weak nnosGetDefaultUserExceptionStackForApplication bound to 0
+[dm] sdk: silk_CB_lags_stage2_10_ms bound to an earlier module's definition (subsdk0)
+[dm] sdk: silk_stereo_pred_joint_iCDF bound to an earlier module's definition (subsdk0)
+[dm] sdk: silk_SNR_table_Q1 bound to an earlier module's definition (subsdk0)
+[dm] sdk: silk_shell_code_table_offsets bound to an earlier module's definition (subsdk0)
+[dm] sdk: silk_NLSF_interpolation_factor_iCDF bound to an earlier module's definition (subsdk0)
+[dm] sdk: silk_LTP_vq_ptrs_Q7 bound to an earlier module's definition (subsdk0)
+[dm] sdk: silk_Transition_LP_B_Q28 bound to an earlier module's definition (subsdk0)
+[dm] sdk: silk_NLSF_CB_NB_MB bound to an earlier module's definition (subsdk0)
+[dm] sdk: undefined weak nnosGetDefaultUserExceptionStackForApplication bound to 0
+[dm] sdk: reloc relative=10917 relr=0 abs/glob=15183 jump=8932 (some bound to an earlier module's definition)
+[dm] sdk: 1127 bound to an earlier module's definition in all
+[dm] force: 527 entries hit, 396 not referenced by this game
+[dm] sdk: NintendoSDK nnSdk-15_3_2-Relea (major 15)
+[dm] stubs=0
+[dm] >>> nnosInitialize
+[dm] guest AS 0x6ff0000000 +0x140000000  heap 0x7128000000 alias 0x7000000000 stack 0x7100000000
+[dm] >>> nninitInitializeSdkModule
+[dm] init takeover: nndiagStartup (no-op)
+[dm] init takeover: oe::Initialize (no-op)
+[dm] init takeover: aoc::Initialize (no-op)
+[dm] init takeover: err::InitializeContextWriterApi (no-op)
+[dm] init takeover: fs::InitializeForApplication (no-op)
+[dm] init takeover: pctl::Initialize (no-op)
+[dm] init takeover: diag::InitializeApplicationAbortObserver (no-op)
+[dm] >>> nninitStartup
+[dm] [mem] AllocateAddressRegion +0x3c000000: 1 address regions live, 0.94 GB reserved, region ends up to +1.00 GB of the alias region (4.00 GB), 0.00 GB mapped
+[dm] main: DT_INIT +0x30 (init_array 285 entries)
+[dm] [mem] alias region mapped up to +1.00 GB (alias region 4.00 GB)
+[dm] subsdk0: DT_INIT +0x30 (init_array 45 entries)
+[dm] sdk: DT_INIT +0x30 (init_array 116 entries)
+[dm] >>> nnMain
+[dm] fs mount rom: → /storage/emulated/0/Android/data/org.nx2a.libraryofruina/files/RomFS (read-only)
+[dm] init takeover: ro::Initialize (no-op)
+[dm] [mem] AllocateAddressRegion +0x103f000: 20 address regions live, 1.01 GB reserved, region ends up to +1.08 GB of the alias region (4.00 GB), 0.11 GB mapped
+[dm] hid supported controller styles 0x1f
+[dm] hid supported controller ids 0x1ff (bit n: No n+1, bit 8 Handheld, bit 9 Other)
+[dm] [nvn] device API 55.15 (SDK 15)
+[dm] [nvn] window origin upper left (as D3D / Metal)
+[dm] [nvn] depth mode near=0 (as D3D / Metal)
+[dm] vi::GetDisplayVsyncEvent: 0x715fb21238 signalled by the host at 60 Hz
+[dm] [vk] GPU Mali-G57 MC2 (vendor 0x13b5, device 0x90930010), Vulkan 1.1.177, driver 32.1.0 (0x8001000)
+[dm] [vk] device has no VK_EXT_robustness2
+[dm] [vk] device has no VK_EXT_depth_clip_control
+[dm] [vk] Vulkan 1.1 device: 23 extensions enabled for the features promoted to 1.2 / 1.3; dynamic rendering no (render pass objects only)
+[dm] [vk] no vertexAttributeInstanceRateDivisor (no vertex attribute divisor extension): vertex streams stepping per N > 1 instances are read per instance
+[dm] [vk] subgroups: size 16 (16-16), stages 0x30, ops 0xff, quad all stages no, pinnable 0x30
+[dm] [vk] vk: loaded 368938 pipeline-cache bytes for this device, driver and shader chain
+[dm] [vk] Mali-G57 MC2, Vulkan 1.1, driver 0x8001000; timeline semaphores yes, BC no (decoded on the CPU), ASTC yes, geometry shaders yes, nullDescriptor no, custom border colours yes, depth clip control no, transform feedback yes; pipeline cache 368938 bytes
+[dm] [vk] hardware buffer handle (3 fds): selected fd[1] (/dmabuf:Gralloc)
+[dm] [vk] hardware buffers: the CPU reads one at 1658 MB/s, malloc memory at 14141 MB/s: uncached, so pools of one chunk stay in cached memory until the GPU first uses them
+[dm] [vk] memory pool 0x70447e8000 +0x54000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 0.3 MB, copied 0.0 MB)
+[dm] [mem] alias region mapped 0.27 GB (application pool 1.00 GB)
+[dm] [vk] memory pool 0x704ac00000 +0x2001000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 32.3 MB, copied 0.0 MB)
+[dm] [vk] memory pool 0x704ce00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 48.3 MB, copied 0.0 MB)
+[dm] [mem] AllocateAddressRegion +0x223f000: 38 address regions live, 1.17 GB reserved, region ends up to +1.25 GB of the alias region (4.00 GB), 0.28 GB mapped
+[dm] [mem] alias region mapped up to +1.25 GB (alias region 4.00 GB)
+[dm] [vk] memory pool 0x704e000000 +0x21c4000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 82.1 MB, copied 0.0 MB)
+[dm] [nvn] window builder present interval 1 (from main+0x83c710)
+[dm] [nvn] WindowBuilderSetNumActiveTextures 3 (the host rotates through the SetTextures count)
+[dm] [nvn] WindowInitialize swap chain 3 textures, interval 1, first 1920x1080 format 0x25
+[dm] [nvn] WindowCrop 0,0 1280x720
+[dm] [vk] shader bundle /storage/emulated/0/Android/data/org.nx2a.libraryofruina/files/shaders.dmsv: version 2, 16754 shaders (16754 zstd-compressed), 57.2 MB; SPIR-V 52.9 MB stored, 191.1 MB decompressed
+[dm] [nvn] SetPointSize: the point size comes from the shader
+[dm] [vk] memory pool 0x7050400000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 98.1 MB, copied 0.0 MB)
+[dm] [nvn] present tick 60 Hz, interval mode game (original semantics) (game profile present_interval; present interval set by the game 1; window, fixed 60 Hz)
+[dm] [nvn] present thread time-constraint policy (period 16.667 ms, computation 2.000 ms) failed to set
+[dm] [vk] memory pool 0x7051600000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 114.1 MB, copied 0.0 MB)
+[dm] [vk] memory pool 0x7052800000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 130.1 MB, copied 0.0 MB)
+[dm] [vk] memory pool 0x7053a00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 146.1 MB, copied 0.0 MB)
+[dm] [nvn] TextureBuilderSetSwizzle not identity (0 0 0 2): remapped with a Metal view when sampling
+[dm] audio #0 OpenAudioOut (default) channels 2 real output (call site main+0x79f810)
+[dm] audio #0 Start (call site main+0x12757ac)
+[dm] SetThreadActivity 0x1005 → pause (ok)
+[dm] SetThreadActivity 0x1005 → resume (ok)
+[dm] [mem] AllocateAddressRegion +0x87f000: 47 address regions live, 1.26 GB reserved, region ends up to +1.35 GB of the alias region (4.00 GB), 0.39 GB mapped
+[dm] [nvn] packaged texture 1024x2048x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x102000
+[dm] [nvn] packaged texture 2048x2048x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x204000
+[dm] [nvn] packaged texture 2000x2000x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x1f8000
+[dm] [nvn] packaged texture 512x512x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x2c000
+[dm] SetThreadActivity 0x1005 → pause (ok)
+[dm] SetThreadActivity 0x1005 → resume (ok)
+[dm] [nvn] packaged texture 512x512x1 levels 1 format 0x1 target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x40000
+[dm] [nvn] packaged texture 4096x2048x1 levels 1 format 0x1 target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x800000
+[dm] [nvn] packaged texture 512x512x1 levels 1 format 0x1 target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x40000
+[dm] [nvn] packaged texture 2048x2048x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x204000
+[dm] [vk] memory pool 0x705ac00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 162.1 MB, copied 0.0 MB)
+[dm] [nvn] packaged texture 1024x1024x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0xac000
+[dm] [nvn] packaged texture 1024x2048x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x102000
+[dm] [nvn] packaged texture 1024x1024x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0xac000
+[dm] [nvn] packaged texture 1024x1024x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0xac000
+[dm] [nvn] packaged texture 1024x2048x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x102000
+[dm] [nvn] packaged texture 2048x2048x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x204000
+[dm] [nvn] packaged texture 2048x2048x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x204000
+[dm] [nvn] packaged texture 512x512x1 levels 1 format 0x7d target 1 layout bytes 0400000007000100 → block height log2=4 (from layout byte 0) size 0x2c000
+[dm] [mem] alias region mapped 0.50 GB (application pool 1.00 GB)
+[dm] [vk] memory pool 0x705e000000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 178.1 MB, copied 0.0 MB)
+[dm] [movie] decoder 0x70461fc150: type 1 output 4 mode 1 priority 16
+[dm] [movie] RegisterClientEvents: 0x70461fbed8 0x70461fbf40 0x70461fbfa8 0x70461fc010
+[dm] [movie] Configure: MediaData width 1920 height 1080
+[dm] [movie] decoder 0x70461fc410: type 4 output 1 mode 1 priority 16
+[dm] [movie] RegisterClientEvents: 0x70461fd1d8 0x70461fd240 0x70461fd2a8 0x70461fd310
+[dm] [movie] Configure (AAC): 2 channels 48000 Hz, headers 0 + 0 bytes
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] fs mount MySave: → /data/user/0/org.nx2a.libraryofruina/files/save.work (transactional save: work directory, swapped in atomically on Commit)
+[dm] hid supported controller styles 0x7
+[dm] hid supported controller ids 0x101 (bit n: No n+1, bit 8 Handheld, bit 9 Other)
+[dm] audio #0 Stop (call site main+0x1275900)
+[dm] audio #0 Close (call site main+0x1275880)
+[dm] audio #1 OpenAudioOut (default) channels 2 real output (call site main+0x79f810)
+[dm] audio #1 Start (call site main+0x12757ac)
+[dm] [movie] Flush
+[dm] [movie] Flush
+[dm] [movie] Stop
+[dm] [movie] decoder 0x70461fc150 destroyed: 0 packets in, 0 frames out; decoded 0 packets, average 0.00 ms per packet, longest 0.00 ms
+[dm] [movie] Stop
+[dm] [movie] decoder 0x70461fc410 destroyed: 0 packets in, 0 frames out; decoded 0 packets, average 0.00 ms per packet, longest 0.00 ms
+[dm] [mem] AllocateAddressRegion +0x1dff000: 59 address regions live, 1.40 GB reserved, region ends up to +1.52 GB of the alias region (4.00 GB), 0.62 GB mapped
+[dm] [mem] alias region mapped up to +1.52 GB (alias region 4.00 GB)
+[dm] [vk] memory pool 0x7060c00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 194.1 MB, copied 0.0 MB)
+[dm] [vk] memory pool 0x7061e00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 210.1 MB, copied 0.0 MB)
+[dm] [vk] prewarm: 96 recorded pipelines on 3 threads
+[dm] [vk] compute pipelines made ahead: 1 of 1 compute shaders in 2 ms
+[dm] [vk] passes: render pass objects with imageless framebuffers
+[dm] [vk] target 256x2 format 37 (format-listed): 16960 bytes
+[dm] [vk] shaders: 64 decompressed so far, 0.4 MB of SPIR-V in 56.5 ms
+[dm] [vk] target 1280x720 format 97 (format-listed): 7372800 bytes
+[dm] [vk] target 1280x720 format 129 (format-listed): 3993600 bytes
+[dm] [vk] target 1920x1080 format 37 (format-listed): 9051968 bytes
+[dm] [vk] target 1920x1080 format 129 (format-listed): 8986624 bytes
+[dm] [vk] target 1024x1024 format 165: 470592 bytes
+[dm] [vk] target 2048x2048 format 165: 1882368 bytes
+[dm] [perf] ADPF session refused (target 16.67 ms, thread 8673; GPU time reported, load increases not signalled)
+[dm] [nvn] init 0: 182 functions 8863 calls | DeviceBuilderSetDefaults=1 DeviceBuilderSetFlags=1 DeviceInitialize=1 DeviceGetProcAddress=1068 DeviceGetInteger=17 DeviceSetWindowOriginMode=1 DeviceSetDepthMode=1 DeviceRegisterFastClearColor=1 DeviceGetSeparateTextureHandle=10 DeviceGetSeparateSamplerHandle=8 QueueBuilderSetDevice=1 QueueBuilderSetDefaults=1 QueueBuilderSetCommandMemorySize=1 QueueBuilderSetComputeMemorySize=1 QueueBuilderSetControlMemorySize=1 QueueBuilderSetCommandFlushThreshold=1 QueueInitialize=1 QueueSetDebugLabel=1 QueueSubmitCommands=2 QueueFlush=1 QueuePresentTexture=1 WindowBuilderSetDevice=1 WindowBuilderSetDefaults=1 WindowBuilderSetNativeWindow=1 WindowBuilderSetTextures=1 WindowBuilderSetPresentInterval=1 WindowBuilderSetNumActiveTextures=1 WindowInitialize=1 WindowSetDebugLabel=1 WindowAcquireTexture=1 WindowGetPresentInterval=1 WindowSetCrop=1 ProgramInitialize=17 ProgramSetDebugLabel=17 ProgramSetShaders=17 MemoryPoolBuilderSetDevice=12 MemoryPoolBuilderSetDefaults=12 MemoryPoolBuilderSetStorage=12 MemoryPoolBuilderSetFlags=12 MemoryPoolInitialize=12 MemoryPoolSetDebugLabel=1 MemoryPoolMap=156 MemoryPoolFlushMappedRange=180 MemoryPoolGetBufferAddress=261 MemoryPoolGetFlags=1364 TexturePoolInitialize=1 TexturePoolSetDebugLabel=1 TexturePoolRegisterTexture=200 SamplerPoolInitialize=1 SamplerPoolSetDebugLabel=1 SamplerPoolRegisterSampler=6 BufferBuilderSetDevice=44 BufferBuilderSetDefaults=62 BufferBuilderSetStorage=55 BufferInitialize=55 BufferSetDebugLabel=40 BufferFinalize=16 BufferMap=55 BufferGetAddress=71 BufferFlushMappedRange=13 BufferGetMemoryPool=17 BufferGetMemoryOffset=17 BufferGetSize=16 TextureBuilderSetDevice=194 TextureBuilderSetDefaults=201 TextureBuilderSetFlags=20 TextureBuilderSetTarget=200 TextureBuilderSetSize2D=11 TextureBuilderSetSize3D=189 TextureBuilderSetLevels=197 TextureBuilderSetFormat=200 TextureBuilderSetSamples=3 TextureBuilderSetSwizzle=192 TextureBuilderSetDepthStencilMode=3 TextureBuilderGetStorageSize=224 TextureBuilderGetStorageAlignment=198 TextureBuilderSetStorage=200 TextureBuilderSetPackagedTextureLayout=154 TextureBuilderGetZCullStorageSize=1 TextureViewSetDefaults=165 TextureViewSetLevels=149 TextureViewSetLayers=79 TextureViewSetTarget=5 TextureInitialize=200 TextureGetZCullStorageSize=3 TextureFinalize=2 TextureSetDebugLabel=1 TextureGetFlags=8 TextureGetTarget=22 TextureGetWidth=1 TextureGetHeight=1 TextureGetLevels=23 TextureGetFormat=9 TextureGetSamples=22 TextureWriteTexels=105 TextureGetMemoryPool=338 TextureGetMemoryOffset=338 TextureGetStorageSize=156 SamplerBuilderSetDevice=1 SamplerBuilderSetDefaults=7 SamplerBuilderSetMinMagFilter=6 SamplerBuilderSetWrapMode=6 SamplerBuilderSetLodBias=6 SamplerBuilderSetCompare=6 SamplerBuilderSetMaxAnisotropy=6 SamplerInitialize=6 BlendStateSetDefaults=112 BlendStateSetBlendTarget=112 BlendStateSetBlendFunc=112 BlendStateSetBlendEquation=112 ColorStateSetDefaults=14 ColorStateSetBlendEnable=112 ColorStateSetLogicOp=14 ChannelMaskStateSetDefaults=14 ChannelMaskStateSetChannelMask=112 MultisampleStateSetDefaults=14 MultisampleStateSetMultisampleEnable=9 MultisampleStateSetSamples=9 MultisampleStateSetAlphaToCoverageEnable=14 MultisampleStateGetMultisampleEnable=4 MultisampleStateGetSamples=4 PolygonStateSetDefaults=1 PolygonStateSetCullFace=1 PolygonStateSetFrontFace=1 PolygonStateSetPolygonMode=1 PolygonStateSetPolygonOffsetEnables=1 DepthStencilStateSetDefaults=3 DepthStencilStateSetDepthTestEnable=3 DepthStencilStateSetDepthWriteEnable=3 DepthStencilStateSetDepthFunc=3 DepthStencilStateSetStencilTestEnable=3 DepthStencilStateSetStencilFunc=2 DepthStencilStateSetStencilOp=2 VertexAttribStateSetDefaults=15 VertexAttribStateSetFormat=15 VertexAttribStateSetStreamIndex=15 VertexStreamStateSetDefaults=8 VertexStreamStateSetStride=8 CommandBufferInitialize=1 CommandBufferSetMemoryCallback=1 CommandBufferSetMemoryCallbackData=1 CommandBufferAddCommandMemory=1 CommandBufferBeginRecording=2 CommandBufferEndRecording=2 CommandBufferBindBlendState=40 CommandBufferBindChannelMaskState=5 CommandBufferBindColorState=5 CommandBufferBindMultisampleState=5 CommandBufferBindPolygonState=2 CommandBufferBindDepthStencilState=6 CommandBufferBindVertexAttribState=12 CommandBufferBindVertexStreamState=12 CommandBufferBindProgram=7 CommandBufferBindVertexBuffers=12 CommandBufferBindUniformBuffers=21 CommandBufferDrawArrays=8 CommandBufferDrawElementsBaseVertex=4 CommandBufferClearColor=8 CommandBufferClearDepthStencil=9 CommandBufferSetViewport=2 CommandBufferSetScissor=3 CommandBufferBindSeparateTexture=7 CommandBufferBindSeparateSampler=7 CommandBufferSetStencilValueMask=6 CommandBufferSetStencilMask=6 CommandBufferSetStencilRef=6 CommandBufferSetPointSize=1 CommandBufferSetPolygonOffsetClamp=1 CommandBufferSetConservativeRasterEnable=1 CommandBufferCopyBufferToTexture=21 CommandBufferCopyTextureToBuffer=1 CommandBufferUpdateUniformBuffer=13 CommandBufferSetRenderTargets=15 CommandBufferBarrier=3 CommandBufferSetTexturePool=1 CommandBufferSetSamplerPool=1 CommandBufferSaveZCullData=4 CommandBufferRestoreZCullData=3 SyncInitialize=6 SyncSetDebugLabel=1 QueueFenceSync=2 QueueWaitSync=1
+[dm] [vk] swapchain 2388x1080 format 37, 4 images (the compositor turns the picture)
+[dm] [overlay] window 2388x1080: the phone layout
+[dm] [overlay] gamepad theme, phone layout: 40 sprites, atlas 2048x1024
+[dm] [vk] prewarm: 96 of 96 pipelines
+[dm] [overlay] window 2388x1080, density 440 dpi: face buttons 9.1 mm, controls x1.10
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] target 1920x1080 format 37 (format-listed): 9051968 bytes
+[dm] [perf] window frame rate 60 fps
+[dm] [nvn] frame 1: 67 functions 1228 calls | DeviceGetSeparateTextureHandle=8 DeviceGetSeparateSamplerHandle=8 QueueSubmitCommands=1 QueuePresentTexture=1 WindowAcquireTexture=1 MemoryPoolGetBufferAddress=2 MemoryPoolGetFlags=3 BufferBuilderSetDevice=2 BufferBuilderSetDefaults=2 BufferBuilderSetStorage=2 BufferInitialize=2 BufferSetDebugLabel=2 BufferMap=3 BufferGetAddress=2 BufferInvalidateMappedRange=1 BufferGetMemoryPool=1 BufferGetMemoryOffset=1 BufferGetSize=1 TextureViewSetDefaults=54 TextureViewSetLevels=8 TextureGetFlags=2 TextureGetTarget=8 TextureGetWidth=1 TextureGetHeight=1 TextureGetLevels=9 TextureGetFormat=3 TextureGetSamples=8 MultisampleStateSetMultisampleEnable=10 MultisampleStateSetSamples=10 MultisampleStateGetMultisampleEnable=5 MultisampleStateGetSamples=5 CommandBufferAddCommandMemory=1 CommandBufferAddControlMemory=1 CommandBufferBeginRecording=1 CommandBufferEndRecording=1 CommandBufferBindBlendState=40 CommandBufferBindChannelMaskState=5 CommandBufferBindColorState=5 CommandBufferBindMultisampleState=5 CommandBufferBindPolygonState=1 CommandBufferBindDepthStencilState=5 CommandBufferBindVertexAttribState=6 CommandBufferBindVertexStreamState=6 CommandBufferBindProgram=5 CommandBufferBindVertexBuffers=6 CommandBufferBindUniformBuffers=9 CommandBufferDrawArrays=2 CommandBufferDrawElementsBaseVertex=4 CommandBufferClearColor=2 CommandBufferClearDepthStencil=3 CommandBufferSetViewport=1 CommandBufferSetScissor=2 CommandBufferBindSeparateTexture=902 CommandBufferBindSeparateSampler=7 CommandBufferSetStencilValueMask=5 CommandBufferSetStencilMask=5 CommandBufferSetStencilRef=5 CommandBufferSetPolygonOffsetClamp=1 CommandBufferSetConservativeRasterEnable=1 CommandBufferUpdateUniformBuffer=6 CommandBufferSetRenderTargets=7 CommandBufferBarrier=3 CommandBufferSaveZCullData=2 CommandBufferRestoreZCullData=2 QueueFenceSync=1 SyncWait=2 QueueWaitSync=1
+[dm] [vk] target 1920x1080 format 37 (format-listed): 9051968 bytes
+[dm] [nvn] frame 2: 67 functions 359 calls | DeviceGetSeparateTextureHandle=8 DeviceGetSeparateSamplerHandle=8 QueueSubmitCommands=1 QueueFlush=1 QueuePresentTexture=1 WindowAcquireTexture=1 MemoryPoolGetBufferAddress=4 MemoryPoolGetFlags=5 BufferBuilderSetDevice=4 BufferBuilderSetDefaults=6 BufferBuilderSetStorage=4 BufferInitialize=4 BufferSetDebugLabel=2 BufferFinalize=3 BufferMap=4 BufferGetAddress=6 BufferGetMemoryPool=4 BufferGetMemoryOffset=4 BufferGetSize=2 TextureViewSetDefaults=54 TextureViewSetLevels=8 TextureGetFlags=2 TextureGetTarget=8 TextureGetLevels=8 TextureGetFormat=2 TextureGetSamples=8 MultisampleStateSetMultisampleEnable=10 MultisampleStateSetSamples=10 MultisampleStateGetMultisampleEnable=5 MultisampleStateGetSamples=5 CommandBufferAddCommandMemory=1 CommandBufferAddControlMemory=1 CommandBufferBeginRecording=1 CommandBufferEndRecording=1 CommandBufferBindBlendState=40 CommandBufferBindChannelMaskState=5 CommandBufferBindColorState=5 CommandBufferBindMultisampleState=5 CommandBufferBindPolygonState=1 CommandBufferBindDepthStencilState=5 CommandBufferBindVertexAttribState=6 CommandBufferBindVertexStreamState=6 CommandBufferBindProgram=5 CommandBufferBindVertexBuffers=6 CommandBufferBindUniformBuffers=9 CommandBufferDrawArrays=2 CommandBufferDrawElementsBaseVertex=4 CommandBufferClearColor=2 CommandBufferClearDepthStencil=3 CommandBufferSetViewport=1 CommandBufferSetScissor=2 CommandBufferBindSeparateTexture=7 CommandBufferBindSeparateSampler=7 CommandBufferSetStencilValueMask=5 CommandBufferSetStencilMask=5 CommandBufferSetStencilRef=5 CommandBufferSetPolygonOffsetClamp=1 CommandBufferSetConservativeRasterEnable=1 CommandBufferUpdateUniformBuffer=6 CommandBufferSetRenderTargets=7 CommandBufferBarrier=3 CommandBufferSaveZCullData=2 CommandBufferRestoreZCullData=2 SyncFinalize=1 QueueFenceSync=1 SyncWait=2 QueueWaitSync=1
+[dm] [nvn] frame 3: 64 functions 335 calls | DeviceGetSeparateTextureHandle=8 DeviceGetSeparateSamplerHandle=8 QueueSubmitCommands=1 QueueFlush=1 QueuePresentTexture=1 WindowAcquireTexture=1 MemoryPoolGetBufferAddress=19 MemoryPoolGetFlags=1 BufferBuilderSetDevice=1 BufferBuilderSetDefaults=1 BufferBuilderSetStorage=1 BufferInitialize=1 BufferSetDebugLabel=1 BufferMap=1 BufferGetAddress=1 BufferGetMemoryPool=1 BufferGetMemoryOffset=1 TextureViewSetDefaults=54 TextureViewSetLevels=8 TextureGetFlags=2 TextureGetTarget=8 TextureGetLevels=8 TextureGetFormat=2 TextureGetSamples=8 MultisampleStateSetMultisampleEnable=10 MultisampleStateSetSamples=10 MultisampleStateGetMultisampleEnable=5 MultisampleStateGetSamples=5 CommandBufferAddCommandMemory=1 CommandBufferAddControlMemory=1 CommandBufferBeginRecording=1 CommandBufferEndRecording=1 CommandBufferBindBlendState=40 CommandBufferBindChannelMaskState=5 CommandBufferBindColorState=5 CommandBufferBindMultisampleState=5 CommandBufferBindPolygonState=1 CommandBufferBindDepthStencilState=5 CommandBufferBindVertexAttribState=6 CommandBufferBindVertexStreamState=6 CommandBufferBindProgram=5 CommandBufferBindVertexBuffers=6 CommandBufferBindUniformBuffers=9 CommandBufferDrawArrays=2 CommandBufferDrawElementsBaseVertex=4 CommandBufferClearColor=2 CommandBufferClearDepthStencil=3 CommandBufferSetViewport=1 CommandBufferSetScissor=2 CommandBufferBindSeparateTexture=7 CommandBufferBindSeparateSampler=7 CommandBufferSetStencilValueMask=5 CommandBufferSetStencilMask=5 CommandBufferSetStencilRef=5 CommandBufferSetPolygonOffsetClamp=1 CommandBufferSetConservativeRasterEnable=1 CommandBufferUpdateUniformBuffer=6 CommandBufferSetRenderTargets=7 CommandBufferBarrier=3 CommandBufferSaveZCullData=2 CommandBufferRestoreZCullData=2 QueueFenceSync=1 SyncWait=2 QueueWaitSync=1
+[dm] [longframe] frame 1 (3.69 s) whole frame 151.8 ms, submit+present 12.3 ms, GPU 13.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [perf] adaptive frame rate: 40 fps (frames p90 53.5 ms, late on screen -1 of 64)
+[dm] [nvn] present thread time-constraint policy (period 25.000 ms, computation 2.000 ms) failed to set
+[dm] [longframe] frame 13 (3.90 s) whole frame 53.5 ms, submit+present 0.6 ms, GPU 6.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 17 (3.96 s) whole frame 23.2 ms, submit+present 2.1 ms, GPU 6.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 21 (4.03 s) whole frame 26.0 ms, submit+present 1.7 ms, GPU 7.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 23 (4.08 s) whole frame 25.3 ms, submit+present 1.4 ms, GPU 6.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [perf] window frame rate 40 fps
+[dm] [vk] target 2000x2000 format 165: 1795584 bytes
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [longframe] frame 120 (6.51 s) whole frame 33.3 ms, submit+present 9.3 ms, GPU 22.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] target 512x512 format 165: 121088 bytes
+[dm] [longframe] frame 251 (9.78 s) whole frame 24.5 ms, submit+present 1.2 ms, GPU 21.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [nvn] timing up to frame 300: frame time p50 24.99 / p95 25.93 / max 151.78 ms (299 frames); frame work p50 24.93 / p95 25.89 / max 143.79 ms (299 frames); NVN submit+present p50 1.20 / p95 2.54 / max 16.71 ms (299 frames); GPU p50 15.14 / p95 18.79 / max 22.85 ms (292 frames);
+[dm] [nvn] frame interval up to frame 300: >16.7ms 287 / 299 frames, p99 33.33 ms
+[dm] [nvn] on-screen up to frame 300: 287 frames, dropped 139 (discarded 0), p99 33.23 ms; footprint 906 MiB; brightness -1.00; thermal -1
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 37 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 0; missed 0 (cumulative)
+[dm] [nvn] frame 300: 65 functions 335 calls
+[dm] [longframe] frame 330 (11.75 s) whole frame 24.1 ms, submit+present 1.2 ms, GPU 20.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 337 (11.93 s) whole frame 25.7 ms, submit+present 2.1 ms, GPU 22.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 345 (12.13 s) whole frame 25.7 ms, submit+present 1.5 ms, GPU 21.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 2000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [longframe] frame 353 (12.33 s) whole frame 25.3 ms, submit+present 1.4 ms, GPU 23.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] target 1280x720 format 37 (format-listed): 4023104 bytes
+[dm] [vk] target 1024x1024 format 165: 470592 bytes
+[dm] [vk] target 1024x2048 format 165: 941184 bytes
+[dm] [vk] target 4096x2048 format 9 (format-listed): 9175104 bytes
+[dm] [vk] target 512x512 format 9 (format-listed): 286784 bytes
+[dm] [longframe] frame 381 (13.12 s) whole frame 117.4 ms, submit+present 59.6 ms, GPU 18.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 383 (13.18 s) whole frame 46.0 ms, submit+present 43.7 ms, GPU 10.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 406 (13.70 s) whole frame 25.1 ms, submit+present 1.4 ms, GPU 20.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 460 (15.05 s) whole frame 25.2 ms, submit+present 1.3 ms, GPU 20.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [longframe] frame 478 (15.50 s) whole frame 25.2 ms, submit+present 1.4 ms, GPU 20.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [thread] waits ended within the spin: 4096, parked after it: 3075
+[dm] [thread] waits ended within the spin: 8192, parked after it: 3256
+[dm] [thread] waits ended within the spin: 16384, parked after it: 3517
+[dm] [thread] waits ended within the spin: 32768, parked after it: 4221
+[dm] [thread] waits ended within the spin: 65536, parked after it: 5488
+[dm] [vk] memory pool 0x7063000000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 226.1 MB, copied 0.0 MB)
+[dm] [vk] memory pools in the last 14.2 s: 2 made (32.0 MB, 0.1 ms; 0 in slab slots, 0 from kept buffers), 1 dropped (16.0 MB, 49.3 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 2 given their buffer at first use (32.0 MB, 22.5 ms)
+[dm] [vk] memory pool 0x7064200000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 242.1 MB, copied 0.0 MB)
+[dm] [longframe] frame 509 (16.27 s) whole frame 25.2 ms, submit+present 1.6 ms, GPU 19.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 510 (17.11 s) whole frame 839.6 ms, submit+present 0.9 ms, GPU 12.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 516 (17.26 s) whole frame 55.3 ms, submit+present 1.0 ms, GPU 14.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 522 (17.40 s) whole frame 47.1 ms, submit+present 33.9 ms, GPU 13.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 526 (17.48 s) whole frame 41.2 ms, submit+present 17.5 ms, GPU 12.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 545 (17.94 s) whole frame 24.4 ms, submit+present 0.7 ms, GPU 19.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [mem] alias region mapped 0.75 GB (application pool 1.00 GB)
+[dm] [mem] alias region mapped 0.75 GB (application pool 1.00 GB)
+[dm] [mem] alias region mapped 0.75 GB (application pool 1.00 GB)
+[dm] [vk] memory pool 0x7067800000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 258.1 MB, copied 0.0 MB)
+[dm] [vk] memory pool 0x7069600000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 274.1 MB, copied 0.0 MB)
+[dm] [mem] AllocateAddressRegion +0x103f000: 77 address regions live, 1.51 GB reserved, region ends up to +1.68 GB of the alias region (4.00 GB), 0.80 GB mapped
+[dm] [mem] FreeAddressRegion +0x103f000: 76 address regions live, 1.50 GB reserved, region ends up to +1.68 GB of the alias region (4.00 GB), 0.80 GB mapped
+[dm] [longframe] frame 571 (18.61 s) whole frame 50.4 ms, submit+present 1.2 ms, GPU 14.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [mem] AllocateAddressRegion +0x103f000: 77 address regions live, 1.51 GB reserved, region ends up to +1.70 GB of the alias region (4.00 GB), 0.80 GB mapped
+[dm] [vk] replay up to present 600: draws 5372, skipped (no program 0, no target 0, no pipeline 0), passes 2292, clears folded 1214, dispatches 0, pipelines 96; presents shown 599, no image 0, never drawn 0; uniform updates landed 3072 (superseded 2168, shadows 7684, CPU reads racing a GPU write 0), same targets kept 1800, most draws in one pass 14
+[dm] [vk] replay per frame (last 600): 9 draws, replay 0.94 ms (descriptor sets 0.29, pipeline keys 0.03), queue submit 0.89 ms, uniform shadows 2 KB; GPU busy 14.54 ms; texture uploads 0.0 (0.03 MB, 0.06 ms); descriptor sets reused 1738, new 6930, key arena bypasses 0 (collecting 0.21 ms, hashing 0.00, new ones 0.07), kept per stage 3 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 600: frame time p50 24.98 / p95 25.80 / max 839.60 ms (300 frames); frame work p50 24.90 / p95 25.70 / max 839.50 ms (300 frames); NVN submit+present p50 1.23 / p95 9.98 / max 59.57 ms (300 frames); GPU p50 14.57 / p95 18.73 / max 22.99 ms (300 frames);
+[dm] [nvn] frame interval up to frame 600: >16.7ms 289 / 300 frames, p99 55.30 ms
+[dm] [nvn] on-screen up to frame 600: 298 frames, dropped 150 (discarded 0), p99 33.30 ms; footprint 1121 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 600: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 40 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 0, pages unprotected before host writes 1057; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 600 frames, 2 resyncs, 2 shown a vsync or more after their time (cumulative)
+[dm] [nvn] frame 600: 65 functions 374 calls
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [perf] adaptive frame rate: 40 fps, frame work p50 15.4 / p90 18.1 / p95 18.7 ms (last 12.5 ms); late on screen 0 of 64, step-downs held back 0
+[dm] [vk] memory pool 0x706cc00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 290.1 MB, copied 0.0 MB)
+[dm] [vk] memory pools in the last 1.2 s: 2 made (32.0 MB, 0.1 ms; 0 in slab slots, 1 from kept buffers), 1 dropped (16.0 MB, 44.8 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 1 given their buffer at first use (16.0 MB, 5.9 ms)
+[dm] [longframe] frame 605 (19.55 s) whole frame 132.3 ms, submit+present 36.5 ms, GPU 8.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] decoder 0x70476beda0: type 1 output 4 mode 1 priority 16
+[dm] [movie] RegisterClientEvents: 0x70476be4f8 0x70476be560 0x70476be5c8 0x70476be630
+[dm] [movie] Configure: MediaData width 1920 height 1080
+[dm] [movie] decoder 0x70476beb50: type 4 output 1 mode 1 priority 16
+[dm] [movie] RegisterClientEvents: 0x70476bf8e8 0x70476bf950 0x70476bf9b8 0x70476bfa20
+[dm] [movie] Configure (AAC): 2 channels 48000 Hz, headers 0 + 0 bytes
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] shared font (standard.ttf): /system/fonts/RobotoStatic-Regular.ttf (305656 bytes, BFTTF 'decrypted' header + TTF as is)
+[dm] shared font: the TTF itself (SDK 15, main does not import ScalableFontEngineHelper::Decode)
+[dm] [mem] AllocateAddressRegion +0x103f000: 86 address regions live, 1.55 GB reserved, region ends up to +1.76 GB of the alias region (4.00 GB), 0.84 GB mapped
+[dm] [mem] alias region mapped up to +1.76 GB (alias region 4.00 GB)
+[dm] [vk] memory pool 0x706fa00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 306.1 MB, copied 0.0 MB)
+[dm] [vk] memory pool 0x7070c00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 322.1 MB, copied 0.0 MB)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 3
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 2
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 1
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 3
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 2
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 1
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [vk] texture format 0x44 (VkFormat 137): the device has no BC textures, decoded on the CPU into VkFormat 37
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 847 time 0 µs flags 0 (1 packets queued)
+[dm] [movie] AAC: 2 channels 48000 Hz, AudioSpecificConfig 2 bytes (object type 2)
+[dm] [vk] memory pool 0x7071e00000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 338.1 MB, copied 0.0 MB)
+[dm] [movie] AAC: MediaCodec decoder c2.android.aac.decoder, 2 channels 48000 Hz, AudioSpecificConfig 2 bytes
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] GetOutputFormat
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 71602 time 16666 µs flags 0 (1 packets queued)
+[dm] [movie] AVC: MediaCodec decoder c2.mtk.avc.decoder, profile 77
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] GetOutputFormat
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 846 time 21333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 846 time 42666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 0 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 847 time 64000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 21333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 22005 time 83333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 178 time 33333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 181 time 50000 µs flags 0 (1 packets queued)
+[dm] [longframe] frame 611 (19.72 s) whole frame 97.3 ms, submit+present 0.7 ms, GPU 5.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 181 time 66666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 846 time 85333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 42666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 846 time 106666 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 64000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 847 time 128000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 85333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 846 time 149333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 106666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 105 time 150000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 69 time 100000 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 69 time 116666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 69 time 133333 µs flags 0 (1 packets queued)
+[dm] [movie] AVC: output 1920x1080 stride 1920 slice height 1080 colour format 0x13 crop 0,0-1919,1079
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 16666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 846 time 170666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 128000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 847 time 192000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 149333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 846 time 213333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 170666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 530 time 216666 µs flags 0 (1 packets queued)
+[dm] [movie] AVC: output 1920x1080 stride 1920 slice height 1080 colour format 0x13 crop 0,0-1919,1079
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 33333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 70 time 166666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 2 time 50000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 75 time 183333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 66666 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 4 time 83333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 846 time 234666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 192000 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 213333 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 234666 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 5 time 100000 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 6 time 116666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 88 time 250000 µs flags 0 (1 packets queued)
+[dm] [longframe] frame 615 (20.11 s) whole frame 364.4 ms, submit+present 125.4 ms, GPU 27.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireOutputBufferIndex → index 7 time 133333 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 8 time 150000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 847 time 320000 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 9 time 166666 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 10 time 183333 flags 0 left 0
+[dm] [movie] GetOutputBufferFormat index 0
+[dm] [movie] GetOutputBuffer index 0 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 11 time 200000 flags 0 left 0
+[dm] [vk] memory pool 0x7073000000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 354.1 MB, copied 0.0 MB)
+[dm] [vk] memory pool 0x7074200000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 370.1 MB, copied 0.0 MB)
+[dm] [longframe] frame 616 (20.14 s) whole frame 27.4 ms, submit+present 13.6 ms, GPU 23.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] GetOutputBufferFormat index 1
+[dm] [movie] GetOutputBuffer index 1 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 320000 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 13 time 266666 flags 0 left 0
+[dm] [movie] GetOutputBufferFormat index 2
+[dm] [movie] GetOutputBuffer index 2 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 2 (0 packets queued)
+[dm] [longframe] frame 617 (20.19 s) whole frame 55.3 ms, submit+present 50.8 ms, GPU 16.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] ReleaseOutputBufferIndex index 3 (2 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 4 (1 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 5 (0 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 6 (0 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 7 (0 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 8 (0 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 9 (0 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 10 (0 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 11 (0 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 13 (0 packets queued)
+[dm] [movie] Flush
+[dm] [movie] Flush
+[dm] [movie] Flush
+[dm] [movie] Flush
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] [vk] memory pools in the last 1.3 s: 5 made (80.0 MB, 0.2 ms; 0 in slab slots, 1 from kept buffers), 1 dropped (16.0 MB, 45.0 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 1 given their buffer at first use (16.0 MB, 6.6 ms)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 3
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AAC: 2 channels 48000 Hz, AudioSpecificConfig 2 bytes (object type 2)
+[dm] [longframe] frame 623 (20.38 s) whole frame 46.2 ms, submit+present 1.2 ms, GPU 13.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AAC: MediaCodec decoder c2.android.aac.decoder, 2 channels 48000 Hz, AudioSpecificConfig 2 bytes
+[dm] [longframe] frame 624 (20.46 s) whole frame 74.2 ms, submit+present 14.7 ms, GPU 16.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 178 time 33333 µs flags 0 (1 packets queued)
+[dm] [longframe] frame 625 (20.63 s) whole frame 174.9 ms, submit+present 86.4 ms, GPU 23.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 847 time 128000 µs flags 0 (1 packets queued)
+[dm] [longframe] frame 626 (20.65 s) whole frame 18.8 ms, submit+present 6.4 ms, GPU 20.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pool 0x7076600000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 386.1 MB, copied 0.0 MB)
+[dm] [longframe] frame 627 (20.69 s) whole frame 36.9 ms, submit+present 30.4 ms, GPU 19.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 192000 flags 0 left 0
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [longframe] frame 629 (20.77 s) whole frame 51.9 ms, submit+present 1.8 ms, GPU 16.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 630 (20.79 s) whole frame 18.8 ms, submit+present 6.9 ms, GPU 22.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 216666 flags 0 left 0
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [longframe] frame 631 (20.80 s) whole frame 13.0 ms, submit+present 6.9 ms, GPU 22.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 632 (20.83 s) whole frame 29.0 ms, submit+present 4.4 ms, GPU 21.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [longframe] frame 633 (20.86 s) whole frame 29.8 ms, submit+present 2.5 ms, GPU 22.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 634 (20.89 s) whole frame 23.6 ms, submit+present 3.3 ms, GPU 24.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 635 (20.94 s) whole frame 54.5 ms, submit+present 16.6 ms, GPU 23.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 1499 time 566666 µs flags 0 (1 packets queued)
+[dm] [perf] adaptive frame rate: 30 fps (frames p90 51.9 ms, late on screen 7 of 64)
+[dm] [longframe] frame 636 (20.97 s) whole frame 29.4 ms, submit+present 16.8 ms, GPU 25.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [nvn] present thread time-constraint policy (period 33.333 ms, computation 2.000 ms) failed to set
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [longframe] frame 637 (21.00 s) whole frame 31.6 ms, submit+present 2.7 ms, GPU 24.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 846 time 810666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 874666 flags 0 left 0
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 750000 flags 0 left 0
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [longframe] frame 643 (21.17 s) whole frame 28.4 ms, submit+present 2.6 ms, GPU 27.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [longframe] frame 649 (21.40 s) whole frame 84.3 ms, submit+present 3.7 ms, GPU 23.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 650 (21.44 s) whole frame 39.8 ms, submit+present 3.0 ms, GPU 28.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] Flush
+[dm] [movie] Flush
+[dm] [vk] memory pool 0x7076600000 +0x1000000: zero-copy when the GPU first uses it (zero-copy 0.0 MB, lazy 402.1 MB, copied 0.0 MB)
+[dm] [movie] Flush
+[dm] [movie] Flush
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] [movie] AAC: 2 channels 48000 Hz, AudioSpecificConfig 2 bytes (object type 2)
+[dm] [movie] AAC: MediaCodec decoder c2.android.aac.decoder, 2 channels 48000 Hz, AudioSpecificConfig 2 bytes
+[dm] audio #1 device callbacks 4000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [movie] decoder 0x706c5395b0: type 1 output 4 mode 1 priority 16
+[dm] [movie] RegisterClientEvents: 0x706c7c0608 0x706c7c0670 0x706c7c06d8 0x706c7c0740
+[dm] [movie] Configure: MediaData width 1920 height 1080
+[dm] [movie] decoder 0x706c516c80: type 4 output 1 mode 1 priority 16
+[dm] [movie] RegisterClientEvents: 0x7047874ac8 0x7047874b30 0x7047874b98 0x7047874c00
+[dm] [movie] Configure (AAC): 2 channels 48000 Hz, headers 0 + 0 bytes
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] [longframe] frame 657 (21.67 s) whole frame 69.2 ms, submit+present 3.9 ms, GPU 25.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] Start
+[dm] [movie] H.264: no packet for 500 ms, what the decoder still held goes out (first case)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 3
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 2
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 1
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 3
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 2
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 1
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 505 time 0 µs flags 0 (1 packets queued)
+[dm] [movie] AAC: 2 channels 48000 Hz, AudioSpecificConfig 2 bytes (object type 2)
+[dm] [movie] AAC: no packet for 200 ms, what the decoder still held goes out (first case)
+[dm] [movie] AAC: MediaCodec decoder c2.android.aac.decoder, 2 channels 48000 Hz, AudioSpecificConfig 2 bytes
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] GetOutputFormat
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 505 time 21333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 459 time 33366 µs flags 0 (1 packets queued)
+[dm] [movie] AVC: MediaCodec decoder c2.mtk.avc.decoder, profile 77
+[dm] [movie] Flush
+[dm] [movie] AVC: MediaCodec decoder c2.mtk.avc.decoder, profile 77
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] GetOutputFormat
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 505 time 42666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 0 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 505 time 64000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 21333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 505 time 85333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 42666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 505 time 106666 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 64000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 505 time 128000 µs flags 0 (1 packets queued)
+[dm] [vk] memory pools in the last 2.1 s: 2 made (32.0 MB, 0.1 ms; 0 in slab slots, 2 from kept buffers), 2 dropped (32.0 MB, 101.6 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 2 given their buffer at first use (32.0 MB, 17.6 ms)
+[dm] [movie] Flush
+[dm] [movie] Stop
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 85333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 505 time 149333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 106666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 77 time 166833 µs flags 0 (1 packets queued)
+[dm] [longframe] frame 663 (22.60 s) whole frame 807.2 ms, submit+present 4.2 ms, GPU 15.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 73 time 66733 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 74 time 100100 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 74 time 133466 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 505 time 170666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 128000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 505 time 192000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 149333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 505 time 213333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 170666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 505 time 234666 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 192000 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 213333 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 234666 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 77 time 300300 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 74 time 200200 µs flags 0 (1 packets queued)
+[dm] [movie] decoder 0x70476beda0 destroyed: 103 packets in, 78 frames out; decoded 103 packets, average 9.08 ms per packet, longest 86.41 ms
+[dm] [movie] Stop
+[dm] [movie] decoder 0x70476beb50 destroyed: 87 packets in, 80 frames out; decoded 87 packets, average 5.89 ms per packet, longest 134.39 ms
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 74 time 233566 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 74 time 266933 µs flags 0 (1 packets queued)
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 505 time 320000 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 320000 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 77 time 433766 µs flags 0 (1 packets queued)
+[dm] [movie] AVC: output 1920x1080 stride 1920 slice height 1080 colour format 0x13 crop 0,0-1919,1079
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 33366 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 74 time 333666 µs flags 0 (1 packets queued)
+[dm] [movie] AVC: output 1920x1080 stride 1920 slice height 1080 colour format 0x13 crop 0,0-1919,1079
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 66733 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 74 time 367033 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 2 time 100100 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 133466 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 4 time 166833 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 5 time 200200 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 74 time 500500 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 6 time 233566 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 7 time 266933 flags 0 left 0
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 505 time 661333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBufferFormat index 0
+[dm] [movie] GetOutputBuffer index 0 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [longframe] frame 671 (22.84 s) whole frame 66.1 ms, submit+present 1.5 ms, GPU 12.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] GetOutputBufferFormat index 1
+[dm] [movie] GetOutputBuffer index 1 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 300300 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 333666 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 8 time 367033 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 9 time 400400 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 661333 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] GetOutputBufferFormat index 2
+[dm] [movie] GetOutputBuffer index 2 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 2 (0 packets queued)
+[dm] [movie] GetOutputBufferFormat index 3
+[dm] [movie] GetOutputBuffer index 3 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 3 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 533866 flags 0 left 0
+[dm] [movie] GetOutputBufferFormat index 4
+[dm] [movie] GetOutputBuffer index 4 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 4 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] GetOutputBufferFormat index 5
+[dm] [movie] GetOutputBuffer index 5 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 5 (0 packets queued)
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 2982 time 1101100 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBufferFormat index 6
+[dm] [movie] GetOutputBuffer index 6 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 6 (2 packets queued)
+[dm] [movie] GetOutputBufferFormat index 7
+[dm] [movie] GetOutputBuffer index 7 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 7 (1 packets queued)
+[dm] [movie] GetOutputBufferFormat index 0
+[dm] [movie] GetOutputBuffer index 0 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (3 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] GetOutputBufferFormat index 1
+[dm] [movie] GetOutputBuffer index 1 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (4 packets queued)
+[dm] [longframe] frame 680 (23.12 s) whole frame 46.2 ms, submit+present 14.4 ms, GPU 20.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] GetOutputBufferFormat index 8
+[dm] [movie] GetOutputBuffer index 8 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 8 (4 packets queued)
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 460 time 1344000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBufferFormat index 9
+[dm] [movie] GetOutputBuffer index 9 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 9 (4 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 1344000 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] GetOutputBufferFormat index 3
+[dm] [movie] GetOutputBuffer index 3 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 3 (4 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 1067733 flags 0 left 0
+[dm] [longframe] frame 686 (23.31 s) whole frame 35.2 ms, submit+present 10.6 ms, GPU 24.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 688 (23.38 s) whole frame 34.2 ms, submit+present 10.6 ms, GPU 22.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [perf] window frame rate 30 fps
+[dm] [movie] GetOutputBufferFormat index 3
+[dm] [movie] GetOutputBuffer index 3 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 3 (4 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 8662 time 2102100 µs flags 0 (4 packets queued)
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 2135466 flags 0 left 0
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 453 time 2709333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 2709333 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] GetOutputBufferFormat index 3
+[dm] [movie] GetOutputBuffer index 3 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 3 (3 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 7083 time 4237566 µs flags 0 (4 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 4270933 flags 0 left 0
+[dm] [movie] GetOutputBufferFormat index 3
+[dm] [movie] GetOutputBuffer index 3 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 3 (4 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 460 time 5440000 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 5440000 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [vk] [perf] display timing: refresh 16.587 ms
+[dm] front end: display rotation 270 degrees: motion axes follow it
+[dm] [perf] adaptive frame rate: 40 fps (frames p90 17.9 ms)
+[dm] [nvn] present thread time-constraint policy (period 25.000 ms, computation 2.000 ms) failed to set
+[dm] [perf] window frame rate 40 fps
+[dm] oe focus state → 2
+[dm] oe notification popped by the game: 15
+[dm] oe focus state → 1
+[dm] oe notification popped by the game: 15
+[dm] [longframe] frame 863 (29.21 s) whole frame 35.6 ms, submit+present 9.9 ms, GPU 22.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 865 (29.28 s) whole frame 32.4 ms, submit+present 7.0 ms, GPU 21.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [nvn] timing up to frame 900: frame time p50 32.84 / p95 42.47 / max 807.18 ms (300 frames); frame work p50 32.78 / p95 42.42 / max 807.14 ms (300 frames); NVN submit+present p50 9.16 / p95 15.10 / max 125.39 ms (300 frames); GPU p50 14.77 / p95 25.07 / max 28.56 ms (300 frames);
+[dm] [nvn] frame interval up to frame 900: >16.7ms 284 / 300 frames, p99 174.88 ms
+[dm] [nvn] on-screen up to frame 900: 295 frames, dropped 263 (discarded 0), p99 199.01 ms; footprint 1631 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 900: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 40 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 2737, pages unprotected before host writes 180988; missed 0 (cumulative)
+[dm] [nvn] frame 900: 55 functions 403 calls
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 2735 time 8508500 µs flags 0 (4 packets queued)
+[dm] [longframe] frame 916 (30.55 s) whole frame 35.2 ms, submit+present 11.4 ms, GPU 13.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 8541866 flags 0 left 0
+[dm] oe focus state → 2
+[dm] oe notification popped by the game: 15
+[dm] front end: display rotation 90 degrees: motion axes follow it
+[dm] oe focus state → 1
+[dm] oe notification popped by the game: 15
+[dm] [longframe] frame 947 (31.32 s) whole frame 25.9 ms, submit+present 9.3 ms, GPU 16.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] GetOutputBufferFormat index 3
+[dm] [movie] GetOutputBuffer index 3 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 3 (4 packets queued)
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] front end: device shaken (peak 2.1 G)
+[dm] front end: shake armed uniform logs f6ee9318f6b303fb#12 (DM_SHAKE_UBO)
+[dm] [vk] ubo: present 974 pass 4 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 974 pass 6 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 975 pass 4 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 975 pass 6 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 976 pass 4 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 976 pass 6 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 977 pass 4 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 977 pass 6 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 978 pass 3 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 978 pass 5 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 979 pass 4 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 979 pass 6 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] audio #1 device callbacks 6000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 605 time 10901333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 10901333 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [longframe] frame 1011 (32.92 s) whole frame 35.2 ms, submit+present 11.5 ms, GPU 12.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1027 (33.32 s) whole frame 35.0 ms, submit+present 11.1 ms, GPU 12.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1029 (33.37 s) whole frame 25.6 ms, submit+present 8.9 ms, GPU 16.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1050 (33.90 s) whole frame 34.7 ms, submit+present 10.4 ms, GPU 11.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1059 (34.12 s) whole frame 35.0 ms, submit+present 11.0 ms, GPU 12.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1063 (34.22 s) whole frame 34.9 ms, submit+present 11.2 ms, GPU 14.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.582 ms
+[dm] [longframe] frame 1076 (34.55 s) whole frame 34.5 ms, submit+present 10.3 ms, GPU 13.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1103 (35.22 s) whole frame 35.1 ms, submit+present 11.4 ms, GPU 12.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1159 (36.62 s) whole frame 34.7 ms, submit+present 11.0 ms, GPU 14.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1175 (37.02 s) whole frame 35.1 ms, submit+present 11.0 ms, GPU 12.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1183 (37.22 s) whole frame 22.6 ms, submit+present 8.3 ms, GPU 17.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] replay up to present 1200: draws 14184, skipped (no program 0, no target 0, no pipeline 0), passes 6304, clears folded 4011, dispatches 0, pipelines 96; presents shown 1199, no image 0, never drawn 0; uniform updates landed 7023 (superseded 7210, shadows 21455, CPU reads racing a GPU write 0), same targets kept 5133, most draws in one pass 102
+[dm] [vk] replay per frame (last 600): 15 draws, replay 6.98 ms (descriptor sets 6.23, pipeline keys 0.04), queue submit 0.73 ms, uniform shadows 3 KB; GPU busy 13.73 ms; texture uploads 1.5 (2.49 MB, 5.98 ms); descriptor sets reused 8436, new 15003, key arena bypasses 0 (collecting 6.17 ms, hashing 0.01, new ones 0.04), kept per stage 5 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 1200: frame time p50 24.60 / p95 34.20 / max 35.25 ms (300 frames); frame work p50 24.52 / p95 34.15 / max 35.20 ms (300 frames); NVN submit+present p50 8.76 / p95 10.82 / max 11.56 ms (300 frames); GPU p50 12.02 / p95 15.14 / max 16.97 ms (300 frames);
+[dm] [nvn] frame interval up to frame 1200: >16.7ms 263 / 300 frames, p99 35.14 ms
+[dm] [nvn] on-screen up to frame 1200: 300 frames, dropped 151 (discarded 0), p99 33.27 ms; footprint 1627 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 1200: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 40 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 2737, pages unprotected before host writes 369372; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 1200 frames, 15 resyncs, 84 shown a vsync or more after their time (cumulative)
+[dm] [nvn] frame 1200: 59 functions 474 calls
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [perf] adaptive frame rate: 40 fps, frame work p50 15.7 / p90 18.2 / p95 18.7 ms (last 12.1 ms); late on screen 0 of 64, step-downs held back 26
+[dm] [longframe] frame 1223 (38.22 s) whole frame 34.7 ms, submit+present 10.4 ms, GPU 11.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1234 (38.50 s) whole frame 34.7 ms, submit+present 10.9 ms, GPU 14.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1239 (38.62 s) whole frame 34.6 ms, submit+present 10.8 ms, GPU 12.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 14415 time 17050366 µs flags 0 (4 packets queued)
+[dm] [longframe] frame 1267 (39.32 s) whole frame 35.1 ms, submit+present 11.5 ms, GPU 11.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 17083733 flags 0 left 0
+[dm] [movie] GetOutputBufferFormat index 3
+[dm] [movie] GetOutputBuffer index 3 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 3 (4 packets queued)
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] [longframe] frame 1318 (40.60 s) whole frame 34.8 ms, submit+present 10.8 ms, GPU 12.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1323 (40.72 s) whole frame 34.8 ms, submit+present 10.6 ms, GPU 10.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1337 (41.07 s) whole frame 34.5 ms, submit+present 11.2 ms, GPU 12.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] decoder 0x7058f58c80: type 1 output 4 mode 1 priority 16
+[dm] [movie] RegisterClientEvents: 0x7058f5a1e8 0x7058f5a250 0x7058f5a2b8 0x7058f5a320
+[dm] [movie] Configure: MediaData width 1920 height 1080
+[dm] [movie] decoder 0x7058f5a4b0: type 4 output 1 mode 1 priority 16
+[dm] [movie] RegisterClientEvents: 0x7058f57e48 0x7058f57eb0 0x7058f57f18 0x7058f57f80
+[dm] [movie] Configure (AAC): 2 channels 48000 Hz, headers 0 + 0 bytes
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] [movie] Flush
+[dm] [movie] Flush
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 3
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 2
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 1
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 3
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 2
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 1
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] Start
+[dm] [movie] Start
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 847 time 0 µs flags 0 (1 packets queued)
+[dm] [movie] AAC: 2 channels 48000 Hz, AudioSpecificConfig 2 bytes (object type 2)
+[dm] [movie] Flush
+[dm] [movie] Flush
+[dm] [movie] Stop
+[dm] [movie] AAC: MediaCodec decoder c2.android.aac.decoder, 2 channels 48000 Hz, AudioSpecificConfig 2 bytes
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] GetOutputFormat
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 71602 time 16666 µs flags 0 (1 packets queued)
+[dm] [movie] decoder 0x706c5395b0 destroyed: 578 packets in, 566 frames out; decoded 578 packets, average 6.13 ms per packet, longest 83.80 ms
+[dm] [movie] Stop
+[dm] [movie] decoder 0x706c516c80 destroyed: 908 packets in, 905 frames out; decoded 908 packets, average 4.31 ms per packet, longest 55.78 ms
+[dm] [movie] AVC: MediaCodec decoder c2.mtk.avc.decoder, profile 77
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] GetOutputFormat
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 846 time 21333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 846 time 42666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 0 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 847 time 64000 µs flags 0 (1 packets queued)
+[dm] [longframe] frame 1351 (41.43 s) whole frame 41.4 ms, submit+present 16.7 ms, GPU 21.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 21333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 22005 time 83333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 178 time 33333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 181 time 50000 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [longframe] frame 1352 (41.44 s) whole frame 3.8 ms, submit+present 2.8 ms, GPU 17.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 181 time 66666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 846 time 85333 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 42666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 846 time 106666 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 64000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 847 time 128000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 85333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 846 time 149333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 106666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 105 time 150000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 1 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 69 time 100000 µs flags 0 (1 packets queued)
+[dm] [longframe] frame 1353 (41.47 s) whole frame 34.0 ms, submit+present 10.5 ms, GPU 17.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] AcquireInputBufferIndex → 0 index 2 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 69 time 116666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 69 time 133333 µs flags 0 (1 packets queued)
+[dm] [movie] SendInputBufferForDecode index 0 offset 0 length 846 time 170666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 128000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 847 time 192000 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 149333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 846 time 213333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 170666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 1 offset 0 length 530 time 216666 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] SendInputBufferForDecode index 2 offset 0 length 70 time 166666 µs flags 0 (1 packets queued)
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 75 time 183333 µs flags 0 (1 packets queued)
+[dm] [movie] AVC: output 1920x1080 stride 1920 slice height 1080 colour format 0x13 crop 0,0-1919,1079
+[dm] [movie] AVC: output 1920x1080 stride 1920 slice height 1080 colour format 0x13 crop 0,0-1919,1079
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 16666 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 33333 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 846 time 234666 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 192000 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 213333 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 1 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 234666 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 2 time 50000 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 3 time 66666 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 88 time 250000 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 4 time 83333 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 5 time 100000 flags 0 left 0
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 847 time 320000 µs flags 0 (1 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 6 time 116666 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 7 time 133333 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 8 time 150000 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 9 time 166666 flags 0 left 0
+[dm] [movie] GetOutputBufferFormat index 0
+[dm] [movie] GetOutputBuffer index 0 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 320000 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] GetOutputBufferFormat index 1
+[dm] [movie] GetOutputBuffer index 1 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 1 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 183333 flags 0 left 0
+[dm] [movie] AcquireOutputBufferIndex → index 1 time 200000 flags 0 left 0
+[dm] [movie] GetOutputBufferFormat index 2
+[dm] [movie] GetOutputBuffer index 2 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 2 (0 packets queued)
+[dm] [movie] GetOutputBufferFormat index 3
+[dm] [movie] GetOutputBuffer index 3 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 3 (0 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 12 time 266666 flags 0 left 0
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [longframe] frame 1364 (41.74 s) whole frame 25.8 ms, submit+present 2.6 ms, GPU 17.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 1330 time 516666 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBufferFormat index 4
+[dm] [movie] GetOutputBuffer index 4 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 4 (2 packets queued)
+[dm] [movie] AcquireInputBufferIndex → 0 index 3 left 0
+[dm] [movie] GetOutputBufferFormat index 5
+[dm] [movie] GetOutputBuffer index 5 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 5 (4 packets queued)
+[dm] [longframe] frame 1366 (41.79 s) whole frame 24.7 ms, submit+present 1.6 ms, GPU 17.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [movie] GetOutputBufferFormat index 6
+[dm] [movie] GetOutputBuffer index 6 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 6 (4 packets queued)
+[dm] [movie] SendInputBufferForDecode index 3 offset 0 length 846 time 661333 µs flags 0 (1 packets queued)
+[dm] [movie] GetOutputBufferFormat index 7
+[dm] [movie] GetOutputBuffer index 7 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 7 (4 packets queued)
+[dm] [movie] GetOutputBufferFormat index 8
+[dm] [movie] GetOutputBuffer index 8 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 8 (4 packets queued)
+[dm] [movie] GetOutputBufferFormat index 9
+[dm] [movie] GetOutputBuffer index 9 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 9 (4 packets queued)
+[dm] [movie] GetOutputBufferFormat index 0
+[dm] [movie] GetOutputBuffer index 0 → 3110400 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (4 packets queued)
+[dm] [movie] AcquireOutputBufferIndex → index 0 time 661333 flags 0 left 0
+[dm] [movie] GetOutputBuffer index 0 → PCM 4096 bytes
+[dm] [movie] ReleaseOutputBufferIndex index 0 (0 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 1 (4 packets queued)
+[dm] [movie] ReleaseOutputBufferIndex index 12 (0 packets queued)
+[dm] [movie] Flush
+[dm] [mem] alias region mapped 1.01 GB (application pool 1.00 GB)
+[dm] [movie] Flush
+[dm] [movie] Stop
+[dm] [movie] decoder 0x7058f58c80 destroyed: 42 packets in, 27 frames out; decoded 42 packets, average 9.73 ms per packet, longest 82.61 ms
+[dm] [movie] Stop
+[dm] [movie] decoder 0x7058f5a4b0 destroyed: 36 packets in, 34 frames out; decoded 36 packets, average 5.36 ms per packet, longest 69.93 ms
+[dm] [longframe] frame 1380 (42.28 s) whole frame 154.0 ms, submit+present 10.7 ms, GPU 6.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 8000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [mem] AllocateAddressRegion +0x103f000: 104 address regions live, 1.73 GB reserved, region ends up to +2.01 GB of the alias region (4.00 GB), 1.06 GB mapped
+[dm] [mem] alias region mapped up to +2.01 GB (alias region 4.00 GB)
+[dm] [longframe] frame 1384 (42.34 s) whole frame 36.3 ms, submit+present 14.8 ms, GPU 8.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1403 (42.83 s) whole frame 49.3 ms, submit+present 1.3 ms, GPU 4.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1414 (43.12 s) whole frame 63.1 ms, submit+present 0.9 ms, GPU 4.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [mem] AllocateAddressRegion +0x103f000: 113 address regions live, 1.76 GB reserved, region ends up to +2.09 GB of the alias region (4.00 GB), 1.10 GB mapped
+[dm] [mem] FreeAddressRegion +0x103f000: 112 address regions live, 1.75 GB reserved, region ends up to +2.11 GB of the alias region (4.00 GB), 1.10 GB mapped
+[dm] [mem] AllocateAddressRegion +0x43f000: 113 address regions live, 1.75 GB reserved, region ends up to +2.11 GB of the alias region (4.00 GB), 1.10 GB mapped
+[dm] [nvn] timing up to frame 1500: frame time p50 24.93 / p95 34.31 / max 154.02 ms (300 frames); frame work p50 24.89 / p95 34.17 / max 152.96 ms (300 frames); NVN submit+present p50 1.68 / p95 10.60 / max 16.70 ms (300 frames); GPU p50 10.95 / p95 15.28 / max 21.68 ms (300 frames);
+[dm] [nvn] frame interval up to frame 1500: >16.7ms 277 / 300 frames, p99 49.25 ms
+[dm] [nvn] on-screen up to frame 1500: 297 frames, dropped 148 (discarded 0), p99 33.56 ms; footprint 1765 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 1500: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 38 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 2737, pages unprotected before host writes 474611; missed 0 (cumulative)
+[dm] [nvn] frame 1500: 55 functions 311 calls
+[dm] [vk] memory pools in the last 4.5 s: 4 made (48.1 MB, 0.0 ms; 0 in slab slots, 1 from kept buffers), 2 dropped (32.0 MB, 43.7 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 1 given their buffer at first use (16.0 MB, 5.8 ms)
+[dm] [vk] texture format 0x42 (VkFormat 133): the device has no BC textures, decoded on the CPU into VkFormat 37
+[dm] [vk] texture format 0x50 (VkFormat 143): the device has no BC textures, decoded on the CPU into VkFormat 97
+[dm] [vk] a long submission: part 1 sent early
+[dm] [vk] a long submission: part 1 sent early
+[dm] [vk] a long submission: part 1 sent early
+[dm] [longframe] frame 1529 (46.90 s) whole frame 974.9 ms, submit+present 30.2 ms, GPU 58.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1530 (46.93 s) whole frame 31.7 ms, submit+present 3.7 ms, GPU 40.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1531 (46.99 s) whole frame 55.9 ms, submit+present 41.6 ms, GPU 29.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1532 (47.04 s) whole frame 50.4 ms, submit+present 46.0 ms, GPU 26.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1533 (47.08 s) whole frame 36.4 ms, submit+present 14.9 ms, GPU 25.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1534 (47.12 s) whole frame 43.3 ms, submit+present 4.8 ms, GPU 25.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1535 (47.21 s) whole frame 86.9 ms, submit+present 17.3 ms, GPU 25.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1536 (47.25 s) whole frame 40.4 ms, submit+present 7.3 ms, GPU 31.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1537 (47.79 s) whole frame 541.5 ms, submit+present 19.8 ms, GPU 31.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1538 (48.26 s) whole frame 470.4 ms, submit+present 17.7 ms, GPU 71.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1539 (48.35 s) whole frame 87.6 ms, submit+present 3.5 ms, GPU 35.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [perf] adaptive frame rate: 30 fps (frames p90 43.3 ms, late on screen 7 of 64)
+[dm] [longframe] frame 1540 (48.37 s) whole frame 20.9 ms, submit+present 4.3 ms, GPU 37.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [nvn] present thread time-constraint policy (period 33.333 ms, computation 2.000 ms) failed to set
+[dm] [longframe] frame 1541 (48.39 s) whole frame 22.6 ms, submit+present 11.9 ms, GPU 32.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1542 (48.43 s) whole frame 43.6 ms, submit+present 31.8 ms, GPU 30.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] memory pools in the last 2.2 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 1 from kept buffers), 1 dropped (16.0 MB, 53.7 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 1 given their buffer at first use (16.0 MB, 6.0 ms)
+[dm] [longframe] frame 1563 (49.08 s) whole frame 62.4 ms, submit+present 3.4 ms, GPU 22.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1578 (49.57 s) whole frame 52.6 ms, submit+present 2.1 ms, GPU 25.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 1.1 s: 3 made (48.0 MB, 0.0 ms; 0 in slab slots, 2 from kept buffers), 2 dropped (32.0 MB, 96.0 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 2 given their buffer at first use (32.0 MB, 19.8 ms)
+[dm] [vk] memory pool 0x708d800000 +0x1000000: its buffer took 16.7 ms when the GPU first used it
+[dm] [longframe] frame 1593 (50.08 s) whole frame 57.0 ms, submit+present 1.8 ms, GPU 28.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1597 (50.20 s) whole frame 48.9 ms, submit+present 19.5 ms, GPU 27.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [perf] window frame rate 30 fps
+[dm] [longframe] frame 1608 (50.58 s) whole frame 60.8 ms, submit+present 2.2 ms, GPU 29.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1612 (50.70 s) whole frame 46.6 ms, submit+present 16.5 ms, GPU 31.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 1.0 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 2 from kept buffers), 2 dropped (32.0 MB, 113.4 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 2 given their buffer at first use (32.0 MB, 29.8 ms)
+[dm] [longframe] frame 1623 (51.10 s) whole frame 70.1 ms, submit+present 2.5 ms, GPU 26.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1638 (51.58 s) whole frame 62.0 ms, submit+present 2.2 ms, GPU 27.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 1.0 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 3 from kept buffers), 2 dropped (32.0 MB, 112.3 ms); slabs 0.0 MB, 0 buffers kept (0.0 MB); 3 given their buffer at first use (48.0 MB, 37.1 ms)
+[dm] [longframe] frame 1653 (52.09 s) whole frame 69.6 ms, submit+present 2.2 ms, GPU 30.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 10000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [longframe] frame 1668 (52.60 s) whole frame 72.2 ms, submit+present 3.1 ms, GPU 30.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [longframe] frame 1676 (52.82 s) whole frame 33.7 ms, submit+present 4.0 ms, GPU 39.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1683 (53.10 s) whole frame 75.7 ms, submit+present 11.4 ms, GPU 34.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 1.4 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 2 from kept buffers), 3 dropped (48.0 MB, 182.0 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 2 given their buffer at first use (32.0 MB, 22.6 ms)
+[dm] [longframe] frame 1698 (53.60 s) whole frame 72.4 ms, submit+present 1.8 ms, GPU 34.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pool 0x708d800000 +0x1000000: its buffer took 18.4 ms when the GPU first used it
+[dm] [longframe] frame 1713 (54.12 s) whole frame 75.0 ms, submit+present 3.7 ms, GPU 25.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 1.0 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 2 from kept buffers), 2 dropped (32.0 MB, 123.2 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 2 given their buffer at first use (32.0 MB, 32.4 ms)
+[dm] [longframe] frame 1728 (54.61 s) whole frame 71.6 ms, submit+present 2.4 ms, GPU 29.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1743 (55.11 s) whole frame 69.6 ms, submit+present 1.7 ms, GPU 29.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 1.0 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 2 from kept buffers), 2 dropped (32.0 MB, 120.0 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 2 given their buffer at first use (32.0 MB, 29.3 ms)
+[dm] [longframe] frame 1758 (55.62 s) whole frame 70.8 ms, submit+present 2.3 ms, GPU 28.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1773 (56.11 s) whole frame 73.5 ms, submit+present 3.0 ms, GPU 28.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 1.1 s: 3 made (48.0 MB, 0.0 ms; 0 in slab slots, 2 from kept buffers), 2 dropped (32.0 MB, 124.2 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 2 given their buffer at first use (32.0 MB, 21.0 ms)
+[dm] [longframe] frame 1788 (56.61 s) whole frame 71.5 ms, submit+present 4.1 ms, GPU 30.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] replay up to present 1800: draws 43829, skipped (no program 0, no target 0, no pipeline 0), passes 12952, clears folded 5979, dispatches 0, pipelines 96; presents shown 1799, no image 0, never drawn 0; uniform updates landed 16162 (superseded 23183, shadows 68633, CPU reads racing a GPU write 0), same targets kept 7892, most draws in one pass 249
+[dm] [vk] replay per frame (last 600): 49 draws, replay 3.82 ms (descriptor sets 2.20, pipeline keys 0.11), queue submit 4.50 ms, uniform shadows 14 KB; GPU busy 18.20 ms; texture uploads 0.6 (0.75 MB, 1.71 ms); descriptor sets reused 45691, new 37038, key arena bypasses 0 (collecting 2.02 ms, hashing 0.03, new ones 0.11), kept per stage 0 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 1800: frame time p50 32.92 / p95 69.64 / max 974.89 ms (300 frames); frame work p50 32.72 / p95 69.50 / max 974.85 ms (300 frames); NVN submit+present p50 9.84 / p95 28.75 / max 46.01 ms (300 frames); GPU p50 28.04 / p95 31.97 / max 71.53 ms (300 frames);
+[dm] [nvn] frame interval up to frame 1800: >16.7ms 289 / 300 frames, p99 470.38 ms
+[dm] [nvn] on-screen up to frame 1800: 296 frames, dropped 272 (discarded 0), p99 480.97 ms; footprint 1861 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 1800: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 38 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3529, pages unprotected before host writes 474611; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 1800 frames, 29 resyncs, 98 shown a vsync or more after their time (cumulative)
+[dm] front end: device shaken (peak 2.2 G)
+[dm] front end: shake armed uniform logs f6ee9318f6b303fb#13 (DM_SHAKE_UBO)
+[dm] [nvn] frame 1800: 66 functions 2324 calls
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] ubo: present 1801 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1802 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1803 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1804 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1805 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] front end: device shaken (peak 2.3 G)
+[dm] front end: shake armed uniform logs f6ee9318f6b303fb#12 (DM_SHAKE_UBO)
+[dm] [vk] ubo: present 1806 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 31.0 / p90 35.0 / p95 70.8 ms (last 30.5 ms); late on screen 0 of 64, step-downs held back 36
+[dm] [vk] memory pool 0x708d800000 +0x1000000: its buffer took 16.6 ms when the GPU first used it
+[dm] [vk] ubo: present 1807 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1808 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1809 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1810 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1811 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [longframe] frame 1803 (57.11 s) whole frame 73.0 ms, submit+present 3.3 ms, GPU 27.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] ubo: present 1812 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1813 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1814 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1815 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1816 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] ubo: present 1817 pass 15 stage 1 c0 0x704ce01000 +16 hash 3ae18aec3df54b23: 1 1 1 1
+[dm] [vk] memory pools in the last 1.0 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 3 from kept buffers), 2 dropped (32.0 MB, 128.1 ms); slabs 0.0 MB, 0 buffers kept (0.0 MB); 3 given their buffer at first use (48.0 MB, 41.6 ms)
+[dm] [longframe] frame 1818 (57.60 s) whole frame 73.4 ms, submit+present 2.3 ms, GPU 28.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1837 (58.23 s) whole frame 73.5 ms, submit+present 14.4 ms, GPU 26.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 1.0 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 0 from kept buffers), 2 dropped (32.0 MB, 115.3 ms); slabs 0.0 MB, 2 buffers kept (32.0 MB); 1 given their buffer at first use (16.0 MB, 10.8 ms)
+[dm] [vk] memory pool 0x708ea00000 +0x1000000: its buffer took 17.1 ms when the GPU first used it
+[dm] [longframe] frame 1850 (58.68 s) whole frame 72.2 ms, submit+present 2.1 ms, GPU 35.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1853 (58.77 s) whole frame 49.2 ms, submit+present 20.3 ms, GPU 33.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.587 ms
+[dm] [mem] alias region mapped 1.25 GB (application pool 1.00 GB)
+[dm] [mem] AllocateAddressRegion +0x103f000: 126 address regions live, 1.87 GB reserved, region ends up to +2.26 GB of the alias region (4.00 GB), 1.25 GB mapped
+[dm] [mem] alias region mapped up to +2.26 GB (alias region 4.00 GB)
+[dm] [vk] memory pools in the last 2.8 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 2 from kept buffers), 0 dropped (0.0 MB, 0.0 ms); slabs 0.0 MB, 0 buffers kept (0.0 MB); 2 given their buffer at first use (32.0 MB, 24.6 ms)
+[dm] save commit #1: /data/user/0/org.nx2a.libraryofruina/files/save.work swapped atomically into /data/user/0/org.nx2a.libraryofruina/files/save (1 save writes so far) (clone + swap 22420 us, since this transaction's first write 33513 us)
+[dm] [longframe] frame 1933 (61.58 s) whole frame 222.5 ms, submit+present 4.4 ms, GPU 12.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1943 (61.87 s) whole frame 60.3 ms, submit+present 2.4 ms, GPU 15.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 12000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [longframe] frame 1983 (63.30 s) whole frame 158.4 ms, submit+present 3.9 ms, GPU 36.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1984 (63.31 s) whole frame 8.2 ms, submit+present 1.7 ms, GPU 39.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1985 (63.35 s) whole frame 38.7 ms, submit+present 30.4 ms, GPU 37.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1986 (63.39 s) whole frame 45.5 ms, submit+present 42.4 ms, GPU 32.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 2.7 s: 1 made (16.0 MB, 0.0 ms; 0 in slab slots, 0 from kept buffers), 1 dropped (16.0 MB, 54.5 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB)
+[dm] [longframe] frame 1987 (63.44 s) whole frame 43.9 ms, submit+present 39.2 ms, GPU 32.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1988 (63.48 s) whole frame 37.6 ms, submit+present 32.8 ms, GPU 29.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1995 (64.27 s) whole frame 604.8 ms, submit+present 10.6 ms, GPU 33.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1996 (64.29 s) whole frame 17.0 ms, submit+present 6.9 ms, GPU 39.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1997 (65.61 s) whole frame 1325.3 ms, submit+present 17.5 ms, GPU 54.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1998 (65.64 s) whole frame 23.8 ms, submit+present 5.6 ms, GPU 41.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 1999 (65.68 s) whole frame 42.5 ms, submit+present 32.3 ms, GPU 35.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] [nvn] timing up to frame 2100: frame time p50 33.20 / p95 39.68 / max 1325.28 ms (300 frames); frame work p50 33.13 / p95 39.60 / max 1325.20 ms (300 frames); NVN submit+present p50 5.27 / p95 26.93 / max 42.39 ms (300 frames); GPU p50 27.53 / p95 32.71 / max 54.81 ms (300 frames);
+[dm] [nvn] frame interval up to frame 2100: >16.7ms 294 / 300 frames, p99 222.51 ms
+[dm] [nvn] on-screen up to frame 2100: 294 frames, dropped 290 (discarded 0), p99 215.61 ms; footprint 1921 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 2100: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 38 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 474811; missed 0 (cumulative)
+[dm] [nvn] frame 2100: 67 functions 5629 calls
+[dm] [longframe] frame 2134 (70.40 s) whole frame 314.4 ms, submit+present 2.6 ms, GPU 27.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2142 (71.45 s) whole frame 836.5 ms, submit+present 6.0 ms, GPU 11.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2143 (71.57 s) whole frame 122.2 ms, submit+present 1.2 ms, GPU 10.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2145 (72.17 s) whole frame 587.1 ms, submit+present 1.1 ms, GPU 6.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 14000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] memory pools in the last 1.4 s: 2 made (32.0 MB, 0.0 ms; 0 in slab slots, 1 from kept buffers), 1 dropped (16.0 MB, 52.5 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB); 1 given their buffer at first use (16.0 MB, 5.8 ms)
+[dm] [longframe] frame 2161 (72.71 s) whole frame 105.7 ms, submit+present 1.4 ms, GPU 7.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2166 (72.83 s) whole frame 56.5 ms, submit+present 2.1 ms, GPU 7.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2168 (74.40 s) whole frame 1560.4 ms, submit+present 45.6 ms, GPU 52.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2169 (74.41 s) whole frame 15.6 ms, submit+present 6.1 ms, GPU 42.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2170 (74.47 s) whole frame 59.7 ms, submit+present 40.8 ms, GPU 35.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2171 (74.52 s) whole frame 48.8 ms, submit+present 36.4 ms, GPU 25.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2172 (74.56 s) whole frame 40.5 ms, submit+present 27.0 ms, GPU 27.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2173 (74.59 s) whole frame 29.6 ms, submit+present 18.3 ms, GPU 27.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2174 (74.63 s) whole frame 32.4 ms, submit+present 18.5 ms, GPU 27.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2175 (74.66 s) whole frame 31.1 ms, submit+present 20.7 ms, GPU 26.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2176 (74.69 s) whole frame 31.4 ms, submit+present 19.2 ms, GPU 25.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2177 (74.72 s) whole frame 30.5 ms, submit+present 18.8 ms, GPU 26.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2178 (74.75 s) whole frame 29.1 ms, submit+present 17.5 ms, GPU 26.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2179 (74.83 s) whole frame 78.2 ms, submit+present 3.8 ms, GPU 27.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2180 (74.86 s) whole frame 28.9 ms, submit+present 7.4 ms, GPU 27.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2182 (74.96 s) whole frame 89.6 ms, submit+present 28.9 ms, GPU 24.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2183 (74.98 s) whole frame 11.7 ms, submit+present 3.6 ms, GPU 28.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2184 (75.00 s) whole frame 23.3 ms, submit+present 7.0 ms, GPU 30.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2185 (75.03 s) whole frame 33.4 ms, submit+present 17.5 ms, GPU 33.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2186 (75.07 s) whole frame 35.4 ms, submit+present 31.5 ms, GPU 33.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2187 (75.11 s) whole frame 38.5 ms, submit+present 28.8 ms, GPU 32.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2188 (75.15 s) whole frame 38.6 ms, submit+present 28.0 ms, GPU 34.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2213 (75.94 s) whole frame 36.2 ms, submit+present 6.1 ms, GPU 34.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2215 (76.01 s) whole frame 37.7 ms, submit+present 11.0 ms, GPU 35.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 2.6 s: 1 made (16.0 MB, 0.0 ms; 0 in slab slots, 0 from kept buffers), 1 dropped (16.0 MB, 66.0 ms); slabs 0.0 MB, 1 buffers kept (16.0 MB)
+[dm] [longframe] frame 2258 (77.49 s) whole frame 68.3 ms, submit+present 9.0 ms, GPU 26.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2272 (78.00 s) whole frame 74.3 ms, submit+present 14.8 ms, GPU 34.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [longframe] frame 2273 (78.03 s) whole frame 29.0 ms, submit+present 11.9 ms, GPU 43.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2318 (79.75 s) whole frame 74.7 ms, submit+present 6.6 ms, GPU 36.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2323 (79.93 s) whole frame 46.2 ms, submit+present 35.7 ms, GPU 46.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2331 (80.35 s) whole frame 84.5 ms, submit+present 5.5 ms, GPU 32.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2344 (80.83 s) whole frame 71.0 ms, submit+present 5.0 ms, GPU 22.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2359 (81.32 s) whole frame 71.8 ms, submit+present 9.5 ms, GPU 27.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [mem] AllocateAddressRegion +0x103f000: 155 address regions live, 2.00 GB reserved, region ends up to +2.47 GB of the alias region (4.00 GB), 1.39 GB mapped
+[dm] [mem] FreeAddressRegion +0x103f000: 154 address regions live, 1.99 GB reserved, region ends up to +2.47 GB of the alias region (4.00 GB), 1.39 GB mapped
+[dm] [mem] AllocateAddressRegion +0x103f000: 155 address regions live, 2.00 GB reserved, region ends up to +2.49 GB of the alias region (4.00 GB), 1.39 GB mapped
+[dm] [longframe] frame 2384 (82.11 s) whole frame 33.8 ms, submit+present 4.1 ms, GPU 37.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 16000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [longframe] frame 2386 (82.23 s) whole frame 82.4 ms, submit+present 4.9 ms, GPU 31.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2387 (82.30 s) whole frame 73.0 ms, submit+present 16.7 ms, GPU 40.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2388 (82.33 s) whole frame 27.0 ms, submit+present 12.8 ms, GPU 38.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] replay up to present 2400: draws 167924, skipped (no program 0, no target 0, no pipeline 0), passes 23627, clears folded 7225, dispatches 0, pipelines 96; presents shown 2399, no image 0, never drawn 0; uniform updates landed 32669 (superseded 107697, shadows 299190, CPU reads racing a GPU write 0), same targets kept 15010, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 207 draws, replay 8.84 ms (descriptor sets 1.36, pipeline keys 0.35), queue submit 2.64 ms, uniform shadows 58 KB; GPU busy 27.51 ms; texture uploads 0.2 (0.06 MB, 0.12 ms); descriptor sets reused 248549, new 82370, key arena bypasses 0 (collecting 0.95 ms, hashing 0.09, new ones 0.19), kept per stage 0 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 2400: frame time p50 33.62 / p95 70.97 / max 1560.40 ms (300 frames); frame work p50 33.46 / p95 69.50 / max 1559.35 ms (300 frames); NVN submit+present p50 15.07 / p95 33.49 / max 45.65 ms (300 frames); GPU p50 28.63 / p95 40.79 / max 52.49 ms (300 frames);
+[dm] [nvn] frame interval up to frame 2400: >16.7ms 291 / 300 frames, p99 587.06 ms
+[dm] [nvn] on-screen up to frame 2400: 298 frames, dropped 296 (discarded 0), p99 547.25 ms; footprint 2045 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 2400: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 37 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475194; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 2400 frames, 67 resyncs, 194 shown a vsync or more after their time (cumulative)
+[dm] [longframe] frame 2392 (82.47 s) whole frame 40.1 ms, submit+present 26.6 ms, GPU 41.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [nvn] frame 2400: 68 functions 5693 calls
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 29.2 / p90 41.7 / p95 47.1 ms (last 35.1 ms); late on screen 2 of 64, step-downs held back 36
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [longframe] frame 2565 (88.40 s) whole frame 37.2 ms, submit+present 30.0 ms, GPU 39.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2632 (90.68 s) whole frame 38.0 ms, submit+present 11.7 ms, GPU 32.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] [longframe] frame 2633 (90.71 s) whole frame 27.5 ms, submit+present 5.5 ms, GPU 35.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2634 (90.74 s) whole frame 30.8 ms, submit+present 3.3 ms, GPU 38.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2635 (90.78 s) whole frame 39.1 ms, submit+present 5.3 ms, GPU 42.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2636 (90.81 s) whole frame 28.0 ms, submit+present 3.0 ms, GPU 45.0 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2637 (90.85 s) whole frame 45.5 ms, submit+present 15.7 ms, GPU 38.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2638 (90.90 s) whole frame 50.2 ms, submit+present 31.1 ms, GPU 36.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] memory pools in the last 9.5 s: 1 made (16.0 MB, 0.0 ms; 0 in slab slots, 0 from kept buffers), 2 dropped (32.0 MB, 117.0 ms); slabs 0.0 MB, 2 buffers kept (32.0 MB); 1 given their buffer at first use (16.0 MB, 10.6 ms)
+[dm] [mem] FreeAddressRegion +0x103f000: 154 address regions live, 1.99 GB reserved, region ends up to +2.49 GB of the alias region (4.00 GB), 1.39 GB mapped
+[dm] [longframe] frame 2661 (91.74 s) whole frame 85.3 ms, submit+present 3.8 ms, GPU 31.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [mem] AllocateAddressRegion +0x103f000: 155 address regions live, 2.00 GB reserved, region ends up to +2.49 GB of the alias region (4.00 GB), 1.39 GB mapped
+[dm] audio #1 device callbacks 18000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [nvn] timing up to frame 2700: frame time p50 33.60 / p95 40.17 / max 85.30 ms (300 frames); frame work p50 33.33 / p95 40.10 / max 85.23 ms (300 frames); NVN submit+present p50 21.58 / p95 30.15 / max 32.93 ms (300 frames); GPU p50 29.84 / p95 36.49 / max 45.04 ms (300 frames);
+[dm] [nvn] frame interval up to frame 2700: >16.7ms 300 / 300 frames, p99 45.55 ms
+[dm] [nvn] on-screen up to frame 2700: 300 frames, dropped 297 (discarded 0), p99 49.79 ms; footprint 2052 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 2700: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 36 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 2700: 68 functions 6669 calls
+[dm] [thread] waits ended within the spin: 131072, parked after it: 44058
+[dm] [vk] memory pools in the last 2.4 s: 1 made (16.0 MB, 0.0 ms; 0 in slab slots, 1 from kept buffers), 1 dropped (16.0 MB, 59.3 ms); slabs 0.0 MB, 2 buffers kept (32.0 MB); 1 given their buffer at first use (16.0 MB, 11.8 ms)
+[dm] [mem] FreeAddressRegion +0x103f000: 154 address regions live, 1.99 GB reserved, region ends up to +2.49 GB of the alias region (4.00 GB), 1.39 GB mapped
+[dm] [longframe] frame 2734 (94.20 s) whole frame 81.7 ms, submit+present 4.4 ms, GPU 25.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [longframe] frame 2771 (95.40 s) whole frame 53.9 ms, submit+present 5.6 ms, GPU 26.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 2772 (95.45 s) whole frame 52.6 ms, submit+present 2.7 ms, GPU 25.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] audio #1 device callbacks 20000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] replay up to present 3000: draws 309667, skipped (no program 0, no target 0, no pipeline 0), passes 35750, clears folded 8437, dispatches 0, pipelines 96; presents shown 2999, no image 0, never drawn 0; uniform updates landed 50285 (superseded 214202, shadows 572300, CPU reads racing a GPU write 0), same targets kept 29410, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 236 draws, replay 18.20 ms (descriptor sets 1.26, pipeline keys 0.39), queue submit 0.10 ms, uniform shadows 64 KB; GPU busy 29.25 ms; texture uploads 0.0 (0.01 MB, 0.02 ms); descriptor sets reused 488838, new 125567, key arena bypasses 0 (collecting 0.86 ms, hashing 0.09, new ones 0.18), kept per stage 0 a frame (memo differences 0)
+[dm] [vk] images: 391 live, 242 MB of textures, 38 evicted so far (a newer texture over their memory)
+[dm] [nvn] timing up to frame 3000: frame time p50 32.95 / p95 38.89 / max 81.68 ms (300 frames); frame work p50 32.67 / p95 38.44 / max 81.60 ms (300 frames); NVN submit+present p50 20.04 / p95 26.12 / max 31.44 ms (300 frames); GPU p50 28.57 / p95 33.04 / max 35.00 ms (300 frames);
+[dm] [nvn] frame interval up to frame 3000: >16.7ms 300 / 300 frames, p99 52.57 ms
+[dm] [nvn] on-screen up to frame 3000: 300 frames, dropped 297 (discarded 0), p99 49.75 ms; footprint 2054 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 3000: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 36 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 3000 frames, 82 resyncs, 340 shown a vsync or more after their time (cumulative)
+[dm] [nvn] frame 3000: 65 functions 6309 calls
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 30.8 / p90 33.9 / p95 34.4 ms (last 29.8 ms); late on screen 0 of 64, step-downs held back 36
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] [vk] [perf] display timing: refresh 16.583 ms
+[dm] audio #1 device callbacks 22000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [nvn] timing up to frame 3300: frame time p50 33.14 / p95 38.11 / max 43.44 ms (300 frames); frame work p50 32.81 / p95 37.62 / max 43.39 ms (300 frames); NVN submit+present p50 6.29 / p95 23.43 / max 32.40 ms (300 frames); GPU p50 28.52 / p95 33.45 / max 37.88 ms (300 frames);
+[dm] [nvn] frame interval up to frame 3300: >16.7ms 300 / 300 frames, p99 41.93 ms
+[dm] [nvn] on-screen up to frame 3300: 300 frames, dropped 294 (discarded 0), p99 49.77 ms; footprint 2060 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 3300: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 3300: 66 functions 6501 calls
+[dm] [longframe] frame 3304 (113.19 s) whole frame 64.8 ms, submit+present 3.2 ms, GPU 25.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [longframe] frame 3305 (113.25 s) whole frame 64.9 ms, submit+present 2.8 ms, GPU 26.5 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] audio #1 device callbacks 24000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] replay up to present 3600: draws 460267, skipped (no program 0, no target 0, no pipeline 0), passes 47150, clears folded 9637, dispatches 0, pipelines 96; presents shown 3599, no image 0, never drawn 0; uniform updates landed 65885 (superseded 329402, shadows 863300, CPU reads racing a GPU write 0), same targets kept 43810, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 251 draws, replay 9.98 ms (descriptor sets 1.20, pipeline keys 0.40), queue submit 0.09 ms, uniform shadows 67 KB; GPU busy 28.77 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 749138, new 166467, key arena bypasses 0 (collecting 0.81 ms, hashing 0.09, new ones 0.16), kept per stage 0 a frame (memo differences 0)
+[dm] [vk] [perf] display timing: 3600 frames, 89 resyncs, 400 shown a vsync or more after their time (cumulative)
+[dm] [nvn] timing up to frame 3600: frame time p50 33.03 / p95 37.55 / max 64.92 ms (300 frames); frame work p50 32.85 / p95 37.15 / max 64.46 ms (300 frames); NVN submit+present p50 8.17 / p95 24.94 / max 28.99 ms (300 frames); GPU p50 28.36 / p95 32.68 / max 35.45 ms (300 frames);
+[dm] [nvn] frame interval up to frame 3600: >16.7ms 300 / 300 frames, p99 42.71 ms
+[dm] [nvn] on-screen up to frame 3600: 298 frames, dropped 293 (discarded 0), p99 50.01 ms; footprint 2040 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 3600: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 3600: 66 functions 6501 calls
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 28.6 / p90 31.3 / p95 32.8 ms (last 29.5 ms); late on screen 0 of 64, step-downs held back 36
+[dm] [longframe] frame 3701 (126.39 s) whole frame 30.1 ms, submit+present 4.1 ms, GPU 38.8 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.583 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] audio #1 device callbacks 26000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [nvn] timing up to frame 3900: frame time p50 33.20 / p95 37.17 / max 41.88 ms (300 frames); frame work p50 32.92 / p95 37.07 / max 41.82 ms (300 frames); NVN submit+present p50 5.69 / p95 20.79 / max 26.66 ms (300 frames); GPU p50 28.60 / p95 33.64 / max 38.77 ms (300 frames);
+[dm] [nvn] frame interval up to frame 3900: >16.7ms 300 / 300 frames, p99 41.21 ms
+[dm] [nvn] on-screen up to frame 3900: 300 frames, dropped 295 (discarded 0), p99 49.81 ms; footprint 2060 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 3900: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 3900: 66 functions 6501 calls
+[dm] [longframe] frame 3927 (133.93 s) whole frame 32.0 ms, submit+present 8.1 ms, GPU 40.3 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] audio #1 device callbacks 28000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] replay up to present 4200: draws 610867, skipped (no program 0, no target 0, no pipeline 0), passes 58550, clears folded 10837, dispatches 0, pipelines 96; presents shown 4199, no image 0, never drawn 0; uniform updates landed 81485 (superseded 444602, shadows 1154300, CPU reads racing a GPU write 0), same targets kept 58210, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 251 draws, replay 6.45 ms (descriptor sets 1.18, pipeline keys 0.40), queue submit 0.09 ms, uniform shadows 67 KB; GPU busy 28.83 ms; texture uploads 0.0 (0.00 MB, 0.01 ms); descriptor sets reused 1009438, new 207367, key arena bypasses 0 (collecting 0.80 ms, hashing 0.09, new ones 0.15), kept per stage 0 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 4200: frame time p50 33.40 / p95 37.70 / max 40.05 ms (300 frames); frame work p50 33.03 / p95 37.30 / max 39.24 ms (300 frames); NVN submit+present p50 5.49 / p95 12.47 / max 18.79 ms (300 frames); GPU p50 28.33 / p95 32.80 / max 40.31 ms (300 frames);
+[dm] [nvn] frame interval up to frame 4200: >16.7ms 300 / 300 frames, p99 39.09 ms
+[dm] [nvn] on-screen up to frame 4200: 298 frames, dropped 296 (discarded 0), p99 49.74 ms; footprint 2034 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 4200: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 4200 frames, 93 resyncs, 445 shown a vsync or more after their time (cumulative)
+[dm] [nvn] frame 4200: 66 functions 6499 calls
+[dm] [vk] [perf] display timing: refresh 16.582 ms
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 28.3 / p90 32.3 / p95 32.9 ms (last 31.9 ms); late on screen 0 of 64, step-downs held back 36
+[dm] [vk] [perf] display timing: refresh 16.589 ms
+[dm] [longframe] frame 4336 (147.56 s) whole frame 30.9 ms, submit+present 3.2 ms, GPU 38.6 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] audio #1 device callbacks 30000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [nvn] timing up to frame 4500: frame time p50 33.13 / p95 37.15 / max 39.20 ms (300 frames); frame work p50 32.81 / p95 36.93 / max 39.17 ms (300 frames); NVN submit+present p50 5.65 / p95 8.83 / max 11.69 ms (300 frames); GPU p50 28.41 / p95 32.76 / max 38.63 ms (300 frames);
+[dm] [nvn] frame interval up to frame 4500: >16.7ms 300 / 300 frames, p99 38.54 ms
+[dm] [nvn] on-screen up to frame 4500: 300 frames, dropped 296 (discarded 0), p99 49.75 ms; footprint 2040 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 4500: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 4500: 66 functions 6501 calls
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] audio #1 device callbacks 32000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] replay up to present 4800: draws 761467, skipped (no program 0, no target 0, no pipeline 0), passes 69950, clears folded 12037, dispatches 0, pipelines 96; presents shown 4799, no image 0, never drawn 0; uniform updates landed 97085 (superseded 559802, shadows 1445300, CPU reads racing a GPU write 0), same targets kept 72610, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 251 draws, replay 5.28 ms (descriptor sets 1.20, pipeline keys 0.41), queue submit 0.10 ms, uniform shadows 67 KB; GPU busy 28.79 ms; texture uploads 0.0 (0.01 MB, 0.02 ms); descriptor sets reused 1269738, new 248267, key arena bypasses 0 (collecting 0.81 ms, hashing 0.10, new ones 0.15), kept per stage 0 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 4800: frame time p50 33.24 / p95 37.88 / max 42.06 ms (300 frames); frame work p50 32.93 / p95 37.62 / max 40.54 ms (300 frames); NVN submit+present p50 5.50 / p95 11.94 / max 22.63 ms (300 frames); GPU p50 28.49 / p95 33.07 / max 37.32 ms (300 frames);
+[dm] [nvn] frame interval up to frame 4800: >16.7ms 300 / 300 frames, p99 39.53 ms
+[dm] [nvn] on-screen up to frame 4800: 300 frames, dropped 295 (discarded 0), p99 49.75 ms; footprint 2060 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 4800: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 4800 frames, 96 resyncs, 512 shown a vsync or more after their time (cumulative)
+[dm] [nvn] frame 4800: 65 functions 6295 calls
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 28.6 / p90 32.0 / p95 32.2 ms (last 26.0 ms); late on screen 0 of 64, step-downs held back 36
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] [vk] [perf] display timing: refresh 16.587 ms
+[dm] [longframe] frame 5053 (171.47 s) whole frame 33.0 ms, submit+present 8.0 ms, GPU 39.2 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 34000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [nvn] timing up to frame 5100: frame time p50 33.35 / p95 36.90 / max 39.55 ms (300 frames); frame work p50 33.17 / p95 36.50 / max 39.21 ms (300 frames); NVN submit+present p50 5.71 / p95 14.69 / max 23.44 ms (300 frames); GPU p50 28.43 / p95 32.69 / max 39.21 ms (300 frames);
+[dm] [nvn] frame interval up to frame 5100: >16.7ms 300 / 300 frames, p99 38.98 ms
+[dm] [nvn] on-screen up to frame 5100: 300 frames, dropped 294 (discarded 0), p99 49.76 ms; footprint 2020 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 5100: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 5100: 66 functions 6501 calls
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] audio #1 device callbacks 36000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] replay up to present 5400: draws 912067, skipped (no program 0, no target 0, no pipeline 0), passes 81350, clears folded 13237, dispatches 0, pipelines 96; presents shown 5399, no image 0, never drawn 0; uniform updates landed 112685 (superseded 675002, shadows 1736300, CPU reads racing a GPU write 0), same targets kept 87010, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 251 draws, replay 5.66 ms (descriptor sets 1.20, pipeline keys 0.40), queue submit 0.09 ms, uniform shadows 67 KB; GPU busy 28.82 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 1530038, new 289167, key arena bypasses 0 (collecting 0.80 ms, hashing 0.10, new ones 0.16), kept per stage 0 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 5400: frame time p50 33.42 / p95 37.60 / max 43.58 ms (300 frames); frame work p50 33.15 / p95 37.19 / max 42.18 ms (300 frames); NVN submit+present p50 5.55 / p95 9.91 / max 18.59 ms (300 frames); GPU p50 28.59 / p95 32.89 / max 35.77 ms (300 frames);
+[dm] [nvn] frame interval up to frame 5400: >16.7ms 300 / 300 frames, p99 40.71 ms
+[dm] [nvn] on-screen up to frame 5400: 300 frames, dropped 295 (discarded 0), p99 49.75 ms; footprint 2062 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 5400: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 5400 frames, 98 resyncs, 563 shown a vsync or more after their time (cumulative)
+[dm] [nvn] frame 5400: 66 functions 6501 calls
+[dm] [vk] [perf] display timing: refresh 16.587 ms
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 28.9 / p90 32.6 / p95 33.6 ms (last 30.3 ms); late on screen 0 of 64, step-downs held back 36
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] [longframe] frame 5604 (189.83 s) whole frame 31.7 ms, submit+present 6.2 ms, GPU 37.4 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] audio #1 device callbacks 38000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [nvn] timing up to frame 5700: frame time p50 33.42 / p95 37.25 / max 41.38 ms (300 frames); frame work p50 33.13 / p95 37.03 / max 41.35 ms (300 frames); NVN submit+present p50 5.90 / p95 14.39 / max 18.80 ms (300 frames); GPU p50 28.20 / p95 33.50 / max 37.38 ms (300 frames);
+[dm] [nvn] frame interval up to frame 5700: >16.7ms 300 / 300 frames, p99 38.38 ms
+[dm] [nvn] on-screen up to frame 5700: 300 frames, dropped 293 (discarded 0), p99 49.75 ms; footprint 2042 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 5700: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 5700: 66 functions 6499 calls
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] audio #1 device callbacks 40000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] replay up to present 6000: draws 1062667, skipped (no program 0, no target 0, no pipeline 0), passes 92750, clears folded 14437, dispatches 0, pipelines 96; presents shown 5999, no image 0, never drawn 0; uniform updates landed 128285 (superseded 790202, shadows 2027300, CPU reads racing a GPU write 0), same targets kept 101410, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 251 draws, replay 5.64 ms (descriptor sets 1.22, pipeline keys 0.41), queue submit 0.09 ms, uniform shadows 67 KB; GPU busy 28.79 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 1790338, new 330067, key arena bypasses 0 (collecting 0.83 ms, hashing 0.09, new ones 0.15), kept per stage 0 a frame (memo differences 0)
+[dm] [vk] images: 391 live, 242 MB of textures, 38 evicted so far (a newer texture over their memory)
+[dm] [nvn] timing up to frame 6000: frame time p50 33.20 / p95 37.69 / max 38.96 ms (300 frames); frame work p50 32.90 / p95 36.92 / max 38.93 ms (300 frames); NVN submit+present p50 5.51 / p95 8.36 / max 11.53 ms (300 frames); GPU p50 28.32 / p95 32.87 / max 37.40 ms (300 frames);
+[dm] [nvn] frame interval up to frame 6000: >16.7ms 300 / 300 frames, p99 38.61 ms
+[dm] [nvn] on-screen up to frame 6000: 300 frames, dropped 297 (discarded 0), p99 49.76 ms; footprint 2050 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 6000: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 6000 frames, 99 resyncs, 618 shown a vsync or more after their time (cumulative)
+[dm] [nvn] frame 6000: 66 functions 6501 calls
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 28.0 / p90 31.5 / p95 32.9 ms (last 28.0 ms); late on screen 0 of 64, step-downs held back 36
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] audio #1 device callbacks 42000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [nvn] timing up to frame 6300: frame time p50 33.41 / p95 37.48 / max 39.09 ms (300 frames); frame work p50 33.02 / p95 37.35 / max 39.05 ms (300 frames); NVN submit+present p50 5.66 / p95 8.75 / max 12.35 ms (300 frames); GPU p50 28.46 / p95 33.15 / max 36.17 ms (300 frames);
+[dm] [nvn] frame interval up to frame 6300: >16.7ms 300 / 300 frames, p99 38.96 ms
+[dm] [nvn] on-screen up to frame 6300: 300 frames, dropped 298 (discarded 0), p99 49.76 ms; footprint 2036 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 6300: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 6300: 66 functions 6501 calls
+[dm] [vk] [perf] display timing: refresh 16.583 ms
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] audio #1 device callbacks 44000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] replay up to present 6600: draws 1213267, skipped (no program 0, no target 0, no pipeline 0), passes 104150, clears folded 15637, dispatches 0, pipelines 96; presents shown 6599, no image 0, never drawn 0; uniform updates landed 143885 (superseded 905402, shadows 2318300, CPU reads racing a GPU write 0), same targets kept 115810, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 251 draws, replay 4.97 ms (descriptor sets 1.18, pipeline keys 0.41), queue submit 0.09 ms, uniform shadows 67 KB; GPU busy 28.82 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 2050638, new 370967, key arena bypasses 0 (collecting 0.80 ms, hashing 0.10, new ones 0.15), kept per stage 0 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 6600: frame time p50 33.44 / p95 37.30 / max 39.41 ms (300 frames); frame work p50 33.13 / p95 36.76 / max 39.37 ms (300 frames); NVN submit+present p50 5.47 / p95 8.35 / max 11.13 ms (300 frames); GPU p50 28.44 / p95 32.62 / max 34.99 ms (300 frames);
+[dm] [nvn] frame interval up to frame 6600: >16.7ms 300 / 300 frames, p99 38.51 ms
+[dm] [nvn] on-screen up to frame 6600: 300 frames, dropped 296 (discarded 0), p99 49.77 ms; footprint 2034 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 6600: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 6600 frames, 100 resyncs, 652 shown a vsync or more after their time (cumulative)
+[dm] [nvn] frame 6600: 66 functions 6503 calls
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [perf] adaptive frame rate: 30 fps, frame work p50 28.7 / p90 31.1 / p95 32.2 ms (last 30.4 ms); late on screen 0 of 64, step-downs held back 36
+[dm] [vk] [perf] display timing: refresh 16.585 ms
+[dm] [longframe] frame 6764 (228.50 s) whole frame 31.3 ms, submit+present 5.5 ms, GPU 35.1 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] [vk] [perf] display timing: refresh 16.584 ms
+[dm] [longframe] frame 6863 (231.80 s) whole frame 31.9 ms, submit+present 5.4 ms, GPU 38.7 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 46000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [nvn] timing up to frame 6900: frame time p50 33.40 / p95 37.72 / max 41.63 ms (300 frames); frame work p50 33.12 / p95 37.17 / max 40.91 ms (300 frames); NVN submit+present p50 5.75 / p95 15.21 / max 22.66 ms (300 frames); GPU p50 28.38 / p95 33.46 / max 38.68 ms (300 frames);
+[dm] [nvn] frame interval up to frame 6900: >16.7ms 300 / 300 frames, p99 41.05 ms
+[dm] [nvn] on-screen up to frame 6900: 300 frames, dropped 293 (discarded 0), p99 49.76 ms; footprint 2058 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 6900: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [nvn] frame 6900: 66 functions 6501 calls
+[dm] [vk] [perf] display timing: refresh 16.583 ms
+[dm] [thread] waits ended within the spin: 262144, parked after it: 212948
+[dm] [vk] [perf] display timing: refresh 16.587 ms
+[dm] [longframe] frame 7163 (241.80 s) whole frame 34.4 ms, submit+present 7.5 ms, GPU 39.9 ms; new pipelines 0 + shader libraries 0, 0.0 ms in all; texture uploads 0 first + 0 re-uploads, 0.0 MB / 0.0 ms
+[dm] audio #1 device callbacks 48000: 240–240 frames each, 4.0 blocks queued on average at callback; in these 2000, 0 underruns, 0.0 ms zero-padded
+[dm] [vk] replay up to present 7200: draws 1363867, skipped (no program 0, no target 0, no pipeline 0), passes 115550, clears folded 16837, dispatches 0, pipelines 96; presents shown 7199, no image 0, never drawn 0; uniform updates landed 159485 (superseded 1020602, shadows 2609300, CPU reads racing a GPU write 0), same targets kept 130210, most draws in one pass 319
+[dm] [vk] replay per frame (last 600): 251 draws, replay 7.14 ms (descriptor sets 1.21, pipeline keys 0.42), queue submit 0.10 ms, uniform shadows 67 KB; GPU busy 28.92 ms; texture uploads 0.0 (0.00 MB, 0.00 ms); descriptor sets reused 2310938, new 411867, key arena bypasses 0 (collecting 0.81 ms, hashing 0.10, new ones 0.16), kept per stage 0 a frame (memo differences 0)
+[dm] [nvn] timing up to frame 7200: frame time p50 33.25 / p95 38.53 / max 112.86 ms (300 frames); frame work p50 33.04 / p95 38.20 / max 112.30 ms (300 frames); NVN submit+present p50 6.27 / p95 21.19 / max 27.80 ms (300 frames); GPU p50 28.45 / p95 33.52 / max 39.94 ms (300 frames);
+[dm] [nvn] frame interval up to frame 7200: >16.7ms 300 / 300 frames, p99 78.94 ms
+[dm] [nvn] on-screen up to frame 7200: 300 frames, dropped 292 (discarded 0), p99 49.79 ms; footprint 1999 MiB; brightness -1.00; thermal -1
+[dm] [nvn] vertex bindings up to frame 7200: per frame address lookups 0 / reused 0, vertex table writes 0 / skipped 0
+[dm] [nvn] thread policy: main thread real-time computation 0.00 ms / period 0.00 ms, real-time policy not in effect, current priority 10 (base 10, policy 0); 35 worker threads QoS 0x21; present QoS 0
+[dm] [nvn] packaged textures: first uploads 0, re-uploads on pool content change 0; write-protection faults 3588, pages unprotected before host writes 475195; missed 0 (cumulative)
+[dm] [vk] [perf] display timing: 7200 frames, 107 resyncs, 786 shown a vsync or more after their time (cumulative)
+[dm] oe focus state → 2
+[dm] oe focus state → 3
+[dm] audio suspended (background / interruption)
+[dm] [nvn] graphics suspended: in-flight GPU work drained
+[dm] [nvn] graphics resumed
+[dm] audio resumed (foreground / interruption ended)
+[dm] oe focus state → 2
+[dm] oe notification popped by the game: 15
+[dm] [vk] [perf] display timing: refresh 16.586 ms
+[dm] [nvn] frame 7200: 66 functions 6559 calls
+[dm] oe focus state → 3
+[dm] audio suspended (background / interruption)
+[dm] [nvn] graphics suspended: in-flight GPU work drained

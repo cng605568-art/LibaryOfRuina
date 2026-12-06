@@ -26,7 +26,7 @@ Ruina Mobile is a small plugin that runs **inside the real PC game** while an An
 
 ## Native route (experimental)
 
-Winlator turned out far too slow on a budget Mali phone (1–6 FPS on a Dimensity 6020). The [`nx2android-profile/`](nx2android-profile/README.md) folder is a second route: a Library of Ruina profile for [nx2android](https://github.com/shirai91/nx2android). nx2android runs the **Switch** version's own ARM64 code natively on the phone, so there's no x86 translation and no Wine. You need your own Switch dump (base game + update 1.0.3) and `prod.keys`. It has not been tested on Android yet; see its README for the steps and the risks.
+Winlator turned out far too slow on a budget Mali phone (1–6 FPS on a Dimensity 6020). The [`nx2android-profile/`](nx2android-profile/README.md) folder is a second route: a Library of Ruina profile for [nx2android](https://github.com/shirai91/nx2android). nx2android runs the **Switch** version's own ARM64 code natively on the phone, so there's no x86 translation and no Wine. You need your own Switch dump (base game + update 1.0.3) and `prod.keys`. On a Dimensity 6020 it boots and plays at 30–40 fps with a few patches to nx2android 0.4.0, but the picture goes black after a few rounds of a fight. That Mali bug is reported to nx2android's developers ([report](docs/nx2android-mali-report.md)). See the profile's README for the steps and the patches.
 
 ---
 

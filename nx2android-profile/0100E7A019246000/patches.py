@@ -18,6 +18,9 @@ CUTS = {
     # at 526; working, the splash at 491 and the load at 507. This is the game's own race, so it is cut here, and nothing is delayed: GotoTitleOrSelectLanguge makes the models first when
     # _option is null, and OnPlayEnd returns when they exist, so the later call from Update keeps what LoadOptionData read.
     'aeea627ddbd1214764dfef5f965e94a2': [
+        # Skip Intro (trilliance's Library-of-Ruina-NX-Mods SkipOpening.pchtxt, as in LoR-NX mods/skip-intro, GPL-3.0): the opening AMV is not played on startup.
+        # main+0x16f3d24 ldr x0, [x19, #0x20] -> b -0x4c
+        (0x16f3d24, '601240f9', 'edffff17', 'Skip Intro: the opening AMV is skipped (trilliance)'),
         (_goto, 'fd7bbea9', _le(_b(_goto, _cave)), 'GotoTitleOrSelectLanguge entry → OnPlayEnd first when _option is null'),
         (_on_play_end, 'fd7bbda9', _le(_b(_on_play_end, _guard)), 'OnPlayEnd entry → return when _option exists'),
         (_cave, 'fd7bbda9f50b00f9fd030091f44f02a994f900f0b5e700d088767739b54645f9f30300aac8000037a0e700d0004445f9684e39972800805288763739a10240f9e00313aaf50b40f9', _le(
